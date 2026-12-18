@@ -1,0 +1,132 @@
+{
+  "abstracts": {
+    "test": {
+      "path": "texts/abstracts/test.jsonl",
+      "rows": 2222
+    },
+    "validation": {
+      "path": "texts/abstracts/validation.jsonl",
+      "rows": 449
+    }
+  },
+  "candidates": {
+    "evaluation": {
+      "path": "data/candidates/evaluation.jsonl",
+      "rows": 14267
+    }
+  },
+  "claim_groups": {
+    "evaluation": {
+      "path": "data/claim_groups/evaluation.jsonl",
+      "rows": 475
+    }
+  },
+  "components": {
+    "test": {
+      "path": "data/components/test.jsonl",
+      "rows": 4721
+    },
+    "validation": {
+      "path": "data/components/validation.jsonl",
+      "rows": 923
+    }
+  },
+  "development_links": {
+    "validation": {
+      "path": "texts/development_links/validation.jsonl",
+      "rows": 2538
+    }
+  },
+  "dispute_index": {
+    "evaluation": {
+      "path": "data/dispute_index/evaluation.jsonl",
+      "rows": 611
+    }
+  },
+  "dispute_keys": {
+    "evaluation": {
+      "path": "data/dispute_keys/evaluation.jsonl",
+      "rows": 611
+    }
+  },
+  "disputes": {
+    "evaluation": {
+      "path": "texts/disputes/evaluation.jsonl",
+      "rows": 611
+    }
+  },
+  "elements": {
+    "evaluation": {
+      "path": "texts/elements/evaluation.jsonl",
+      "rows": 1875
+    }
+  },
+  "objections": {
+    "evaluation": {
+      "path": "texts/objections/evaluation.jsonl",
+      "rows": 611
+    }
+  },
+  "probe_keys": {
+    "test": {
+      "path": "data/probe_keys/test.jsonl",
+      "rows": 2855
+    },
+    "validation": {
+      "path": "data/probe_keys/validation.jsonl",
+      "rows": 563
+    }
+  },
+  "probes": {
+    "test": {
+      "path": "data/probes/test.jsonl",
+      "rows": 2855
+    },
+    "validation": {
+      "path": "data/probes/validation.jsonl",
+      "rows": 563
+    }
+  },
+  "quotes": {
+    "evaluation": {
+      "path": "texts/quotes/evaluation.jsonl",
+      "rows": 1247
+    }
+  },
+  "role_coverage": {
+    "test": {
+      "path": "data/role_coverage/test.jsonl",
+      "rows": 2536
+    },
+    "validation": {
+      "path": "data/role_coverage/validation.jsonl",
+      "rows": 456
+    }
+  },
+  "role_quotes": {
+    "test": {
+      "path": "texts/role_quotes/test.jsonl",
+      "rows": 4908
+    },
+    "validation": {
+      "path": "texts/role_quotes/validation.jsonl",
+      "rows": 864
+    }
+  },
+  "sources": {
+    "test": {
+      "path": "data/sources/test.jsonl",
+      "rows": 2222
+    },
+    "validation": {
+      "path": "data/sources/validation.jsonl",
+      "rows": 449
+    }
+  },
+  "versions": {
+    "corpus": {
+      "path": "data/versions/corpus.jsonl.gz",
+      "rows": 1002933
+    }
+  }
+}

@@ -1,0 +1,923 @@
+{"component_id":"co_1792b0ec5a92cb88a23a05a9","probe_id":"q_009b6932670d","state":"omitted","text":"remote center of motion constraint at the incision"}
+{"component_id":"co_355c23016f871343308a5193","probe_id":"q_009b6932670d","state":"omitted","text":"passivity-preserving bilateral control under communication delays"}
+{"component_id":"co_6d313368a4c2598d1b97cdaf","probe_id":"q_009b6932670d","state":"kept","text":"spatial constraints protecting sensitive anatomical structures, valid under constant and variable delays"}
+{"component_id":"co_f478174458c57718df7d30d0","probe_id":"q_009b6932670d","state":"omitted","text":"bounded leader–follower tracking error guarantee"}
+{"component_id":"co_54e84aea138d55a1fb7ca0a0","probe_id":"q_0198e2926067","state":"kept","text":"fine-tuning on a modest number of labeled examples to discriminate false premise questions"}
+{"component_id":"co_b8e56cb77daf84f4fb5b3e6d","probe_id":"q_0198e2926067","state":"omitted","text":"annotated dataset of false premise questions with explanations and revised true premise questions"}
+{"component_id":"co_d5149b550b41b6490fcf8d1f","probe_id":"q_0198e2926067","state":"omitted","text":"generating explanations of the false premise as rebuttals"}
+{"component_id":"co_f5eff9d13c87cbeff9047ed8","probe_id":"q_0198e2926067","state":"omitted","text":"replaying general questions during training to retain general QA ability"}
+{"component_id":"co_3d3cb998f905221b77f742d3","probe_id":"q_01adcd329d17","state":"omitted","text":"second (non-adversarial) vicinity distribution"}
+{"component_id":"co_4c4313f158a2305ae4b0f82e","probe_id":"q_01adcd329d17","state":"omitted","text":"training NMT models with embeddings of virtual sentences in sequence-to-sequence learning"}
+{"component_id":"co_a4f997bca5c63f5e5bf1c4c6","probe_id":"q_01adcd329d17","state":"omitted","text":"vicinal risk minimization over virtual sentences drawn from two vicinity distributions"}
+{"component_id":"co_af20806daf9343d478e772f1","probe_id":"q_01adcd329d17","state":"kept","text":"novel adversarial vicinity distribution over a smooth interpolated embedding space anchored at observed training sentence pairs"}
+{"component_id":"co_0434b13a6c8992a0c7878621","probe_id":"q_02c136b27f2b","state":"omitted","text":"structural analysis of bonded complexes and coordination numbers across compositions"}
+{"component_id":"co_7b96763719308dcb61eaaab4","probe_id":"q_02c136b27f2b","state":"kept","text":"ion probes with in-situ UV-Vis spectroscopy for quantitative acidity-basicity scale of NaCl-AlCl3 melts"}
+{"component_id":"co_a43dc90a60793d2d1a4c4fb8","probe_id":"q_02c136b27f2b","state":"omitted","text":"correlation between acidity-basicity and measured fundamental properties"}
+{"component_id":"co_154d1e86bf032d5ccee8e1c7","probe_id":"q_04749833d499","state":"omitted","text":"defensive processing as evidence of identity threat"}
+{"component_id":"co_85d4da2e73718fea73cabbf6","probe_id":"q_04749833d499","state":"omitted","text":"self-affirmation as attenuator of stigma's negative effect"}
+{"component_id":"co_c25306490038bdad83312ad1","probe_id":"q_04749833d499","state":"omitted","text":"stigma-by-association messaging intervention"}
+{"component_id":"co_cfa00707c0f491264a4394c0","probe_id":"q_04749833d499","state":"omitted","text":"combined marketer tactics (activating moral identity, self-affirming frames, highlighting low-stigma risk factors)"}
+{"component_id":"co_e1f8b0768ec49de02a67cad1","probe_id":"q_04749833d499","state":"kept","text":"moral-taint account of the interaction between moral identity and risk factor stigma on compliance"}
+{"component_id":"co_9ac7a068de9bfeb190440093","probe_id":"q_04836cd2b583","state":"kept","text":"differentiable graph optimisation layer with the source image as an explicit constraint, including sparse-graph gradient propagation"}
+{"component_id":"co_e975491bbf985653b3c01f0f","probe_id":"q_04836cd2b583","state":"omitted","text":"learned edge potentials from a deep feature extractor encoding large-receptive-field context from the guide image"}
+{"component_id":"co_2b96371cce823d76679ea774","probe_id":"q_04d12baae43a","state":"kept","text":"anthropomorphic chatbot design with human-like name and avatar"}
+{"component_id":"co_68bee95f224678b94238dda8","probe_id":"q_04d12baae43a","state":"omitted","text":"customer's angry versus nonangry emotional state as a moderating condition"}
+{"component_id":"co_d701ddc1c9bbb864fd0538e1","probe_id":"q_04d12baae43a","state":"omitted","text":"expectancy-violation mechanism driven by inflated pre-encounter expectations of chatbot efficacy"}
+{"component_id":"co_1617866755f0313b31874e89","probe_id":"q_069fd0bc05d9","state":"omitted","text":"Thermal treatments across SOFC operating temperature range to analyze mesostructure stability"}
+{"component_id":"co_2ca7e2bf49338aca764b2026","probe_id":"q_069fd0bc05d9","state":"omitted","text":"Deposition of dense and mesoporous 4 mol% YSZ thin films on amorphous silica substrates"}
+{"component_id":"co_72822412a53088f4340a5c32","probe_id":"q_069fd0bc05d9","state":"omitted","text":"Electrochemical impedance spectroscopy characterization of conduction mechanism"}
+{"component_id":"co_dfc562aba69c9e34395fe4e8","probe_id":"q_069fd0bc05d9","state":"kept","text":"Density functional theory calculation of oxide ion migration energy barriers on the (110) surface"}
+{"component_id":"co_6d86f3466779d05b48e5948b","probe_id":"q_072a8398bc89","state":"omitted","text":"LLM-based extraction of abstract action knowledge from language-annotated demonstrations"}
+{"component_id":"co_a6fb52fed8edfd2a98380bb7","probe_id":"q_072a8398bc89","state":"omitted","text":"library of structured high-level action representations"}
+{"component_id":"co_d362758f2c987fc466b5cf0d","probe_id":"q_072a8398bc89","state":"omitted","text":"neural network-based policy controllers for each high-level action"}
+{"component_id":"co_fd560d7a3af33a64bd84eb93","probe_id":"q_072a8398bc89","state":"kept","text":"visually grounded preconditions and effects for each high-level action, recovered automatically without manual labels"}
+{"component_id":"co_33056f5757dbc6e98661382d","probe_id":"q_082dfbb916ce","state":"omitted","text":"automated high-throughput large-scale molecular dynamics simulation data generation"}
+{"component_id":"co_b0cddecfb6612049c094a1f5","probe_id":"q_082dfbb916ce","state":"omitted","text":"uncertainty quantification-driven active learning loop"}
+{"component_id":"co_d2315cd3a3d5dc00643b54fe","probe_id":"q_082dfbb916ce","state":"kept","text":"physics-informed graph neural network architecture for learning mobility laws"}
+{"component_id":"co_01af11a47a05cfa409f651dd","probe_id":"q_083f8e1ba8c7","state":"omitted","text":"desiderata and challenges of the inclusive approach to text"}
+{"component_id":"co_4c9b3f709e449fde225f8e96","probe_id":"q_083f8e1ba8c7","state":"kept","text":"two-tier taxonomy of linguistic and non-linguistic elements in textual sources"}
+{"component_id":"co_78fdf2df984530e078dfb6fa","probe_id":"q_083f8e1ba8c7","state":"omitted","text":"survey of existing work extending the notion of text using the taxonomy"}
+{"component_id":"co_8bd308a7c55f3cfe65ca5f2b","probe_id":"q_083f8e1ba8c7","state":"omitted","text":"common terminology for production and transformation of textual data"}
+{"component_id":"co_c8c1fc7fccec70b0967430df","probe_id":"q_083f8e1ba8c7","state":"omitted","text":"community-level reporting proposal"}
+{"component_id":"co_140e51a408ced5237e425919","probe_id":"q_085b775c446f","state":"omitted","text":"large-scale visuomotor Transformer policy trained by imitating the TAMP agent"}
+{"component_id":"co_1cc3af42700fc6a75ef80095","probe_id":"q_085b775c446f","state":"kept","text":"TAMP-based data generation pipeline tailored for imitation learning"}
+{"component_id":"co_5859a64af2c5c6a36c9115b0","probe_id":"q_08af5d6d310c","state":"kept","text":"concept-map-based visual recommendation of inter-concept and inter-video links forming learning pathways"}
+{"component_id":"co_8e0fb8178fbb8ec0a8eba686","probe_id":"q_08af5d6d310c","state":"omitted","text":"computational pipeline for content analysis of video transcripts"}
+{"component_id":"co_426e38608b7ecbfd6f56e937","probe_id":"q_0d4d6fe81eab","state":"omitted","text":"adapting the control strategy using parameter estimates"}
+{"component_id":"co_72e5c530250fbd9e1583e450","probe_id":"q_0d4d6fe81eab","state":"kept","text":"recursive least squares payload mass estimation"}
+{"component_id":"co_a7d0e204879009d86e1b79fe","probe_id":"q_0d4d6fe81eab","state":"omitted","text":"vision-based payload state estimator"}
+{"component_id":"co_ad0d1222f001f070b0c0e20b","probe_id":"q_0d4d6fe81eab","state":"omitted","text":"LQG feedback controller for active swing damping"}
+{"component_id":"co_ae2874b983b744ba51a12c72","probe_id":"q_0d4d6fe81eab","state":"omitted","text":"sine wave estimator for cable length"}
+{"component_id":"co_cfa1242c533f06518bce6f4a","probe_id":"q_0d4d6fe81eab","state":"omitted","text":"feedforward notch filter for avoiding swing excitation"}
+{"component_id":"co_0454f1d922edc3fd8e7a1cb8","probe_id":"q_0fe59fb8f96c","state":"omitted","text":"network realization with optical fiber or free-space links and secure repeaters"}
+{"component_id":"co_85b0a83eb443a1ccb39b826b","probe_id":"q_0fe59fb8f96c","state":"omitted","text":"end-to-end secure communication scheme with private message authentication"}
+{"component_id":"co_c97bdf43b8ce78659a03a2ee","probe_id":"q_0fe59fb8f96c","state":"omitted","text":"route proposal model for routing private messages"}
+{"component_id":"co_fce67568e27fc836057a5ea3","probe_id":"q_0fe59fb8f96c","state":"kept","text":"machine-learning-based malicious node detection from authentication results (supervised and unsupervised algorithms)"}
+{"component_id":"co_600d15ecc1096288bcea0ac8","probe_id":"q_100f37360bb2","state":"omitted","text":"Raman spectroscopy to detect methane incorporation and determine methane content"}
+{"component_id":"co_700e166c01528f10ffbbd4dc","probe_id":"q_100f37360bb2","state":"kept","text":"two-stage synthesis of methane-doped hydrogen-rich sulfide crystals (precursor formation from sulfur and methane-hydrogen fluid, then single-crystal growth)"}
+{"component_id":"co_7b0e6a64d778caaae7ad689d","probe_id":"q_100f37360bb2","state":"omitted","text":"mapping of pressure-dependent structural phase transitions"}
+{"component_id":"co_80b33b8966056c515e047831","probe_id":"q_100f37360bb2","state":"omitted","text":"synthesis from elemental carbon as an alternative carbon source"}
+{"component_id":"co_b9f5ec69ed17366806fd9045","probe_id":"q_100f37360bb2","state":"omitted","text":"single-crystal X-ray diffraction to determine structure and methane-for-H2S substitution"}
+{"component_id":"co_22cdb8b109b69c270634a1d3","probe_id":"q_1020f891a380","state":"omitted","text":"zero-shot transfer of difficulty score to generate curricula for imitation-learning planner"}
+{"component_id":"co_91752b0a029fcf8a75831ebe","probe_id":"q_1020f891a380","state":"omitted","text":"prioritizing difficult scenarios during training"}
+{"component_id":"co_b645a6308b68488d526e696e","probe_id":"q_1020f891a380","state":"kept","text":"difficulty prediction model trained on fleet-collected driving data"}
+{"component_id":"co_b793bce01f083166809e7bfb","probe_id":"q_104a6c38c064","state":"omitted","text":"Generation-evaluation joint training that leverages implicit preference from the data collection process"}
+{"component_id":"co_b7ad5a984352752146af9a42","probe_id":"q_104a6c38c064","state":"kept","text":"Annotator-in-the-loop collection of explicit demonstrations by selecting or amending model-generated candidate replies, producing a Chinese chit-chat dataset"}
+{"component_id":"co_7633b68d3e05a838f04db7fe","probe_id":"q_12052c45db89","state":"kept","text":"contextual multi-armed bandit byte selection balancing high-importance bytes and rarely chosen bytes"}
+{"component_id":"co_a44fc2fe670b4ce967d0774b","probe_id":"q_12052c45db89","state":"omitted","text":"online low-overhead updating of per-byte Shapley values during fuzzing"}
+{"component_id":"co_730c474bf1f44030c6a9a7b3","probe_id":"q_12dcd7222d47","state":"kept","text":"end-to-end influencer-marketing funnel (followers, reach, engagement, revenue) with endorsement cost accounting and ROI metrics"}
+{"component_id":"co_b374823b61b53835456e1ccb","probe_id":"q_12dcd7222d47","state":"omitted","text":"mediation analysis of engagement linking followership to ROI"}
+{"component_id":"co_e9f8ed9e6e2ca6e83c8c2b78","probe_id":"q_12dcd7222d47","state":"omitted","text":"comparison of low- versus high-followership influencer targeting"}
+{"component_id":"co_6724dd714829ceae00d41aba","probe_id":"q_1410b5a91c13","state":"omitted","text":"isoform-specific downregulation showing only isoform 1 supports viral replication"}
+{"component_id":"co_7bca95761b050a681fd466f9","probe_id":"q_1410b5a91c13","state":"kept","text":"G4 ligand-mediated stabilization of a specific G-quadruplex in the first exon of TMPRSS2 isoform 1 to downregulate its expression"}
+{"component_id":"co_fe440bbe90f42015674be20b","probe_id":"q_1410b5a91c13","state":"omitted","text":"SNP analysis showing a variant destroys the G4 motif and abolishes ligand responsiveness"}
+{"component_id":"co_3c9a5edab55d989b6107a309","probe_id":"q_14a3ddbfa3e5","state":"omitted","text":"enoxacin loading into the nanoparticles for antibacterial, anti-inflammatory and anti-osteolytic effect"}
+{"component_id":"co_b9dadd54a5045680e041fa13","probe_id":"q_14a3ddbfa3e5","state":"kept","text":"covalent immobilization of human BMP4 on mesoporous silica nanoparticles"}
+{"component_id":"co_9bcee2f37868eae4da27ffef","probe_id":"q_159e344f487a","state":"kept","text":"neural network mimicking the human auditory processing pipeline with automatically learned localization features"}
+{"component_id":"co_cb2f4efd1ec20119c248c45f","probe_id":"q_159e344f487a","state":"omitted","text":"extension and adaptation of trained networks to new environments with minimal extra training data"}
+{"component_id":"co_b5ecfa16a43def035e854f32","probe_id":"q_174ca28b206f","state":"kept","text":"coarse-to-fine deep neural network handling color enhancement and detail enhancement separately, trained end-to-end"}
+{"component_id":"co_e842f36fd571ecf41c5749c0","probe_id":"q_174ca28b206f","state":"omitted","text":"new large dataset of images with a wide range of exposure values paired with properly exposed images"}
+{"component_id":"co_20cf8ca58547c48dfa53dc21","probe_id":"q_17aeda39bc28","state":"omitted","text":"unified optimization resolving scale ambiguity and rigid poses, giving a cost usable in sensor fusion"}
+{"component_id":"co_2b3b579bd1f2f36ac30bdd61","probe_id":"q_17aeda39bc28","state":"kept","text":"kernel-based nonrigid transformation with closed-form global solution for principal axes up to per-axis scale ambiguity"}
+{"component_id":"co_7252b1c570c6c4a3eb42c986","probe_id":"q_17f313995613","state":"omitted","text":"incremental mesh rendering algorithm with fill-in-the-blank buffer update and precise memory reallocation"}
+{"component_id":"co_92af4f436b8ddf98a623cd49","probe_id":"q_17f313995613","state":"omitted","text":"visual guidance of users with streaming incrementally reconstructed mesh during data collection"}
+{"component_id":"co_a2ebc9822f74346f0f2dff43","probe_id":"q_17f313995613","state":"kept","text":"incremental mesh extraction algorithm with slice-style management for lossless fusion of streaming mesh data"}
+{"component_id":"co_c147110c19791d89c49c9fae","probe_id":"q_17f313995613","state":"omitted","text":"data transmission and human-computer interaction optimizations"}
+{"component_id":"co_6eb57b77a87a20300a9abbe6","probe_id":"q_1974d988029f","state":"omitted","text":"moderation by experiencer knowledge (obvious imperfection or easily imagined counterfactual)"}
+{"component_id":"co_8caa899293cb8ccb89736583","probe_id":"q_1974d988029f","state":"omitted","text":"upward-versus-downward counterfactual contrast ruling out a general desire to share information"}
+{"component_id":"co_b5c6354d7ff17f3b7634ef8a","probe_id":"q_1974d988029f","state":"kept","text":"knowledge-asymmetry mechanism (presenters under-adjust for knowing more than experiencers, missing that mentioning a flaw exposes it)"}
+{"component_id":"co_cccc9c838d8adbb234c5c71a","probe_id":"q_1974d988029f","state":"omitted","text":"presenter-experiencer discrepancy paradigm across multiple studies"}
+{"component_id":"co_9cec665adf12d0a6a48e9f37","probe_id":"q_19b48a377cfc","state":"omitted","text":"experimental near-field blast test program with different concrete and reinforcement types"}
+{"component_id":"co_d4fee9d5e4848af72d274519","probe_id":"q_19b48a377cfc","state":"omitted","text":"UHPC beams reinforced with GFRP bars as the proposed structural design"}
+{"component_id":"co_eceda8b0d46791eede16b63e","probe_id":"q_19b48a377cfc","state":"kept","text":"coupled finite element model in LS-DYNA for predicting beam response under near-field explosions"}
+{"component_id":"co_33dba0cfdd847a4147836dbf","probe_id":"q_1b4bdd327365","state":"omitted","text":"special cases with data-dependent and data-independent utility formulations"}
+{"component_id":"co_7c20d78d22795dbda5a4677d","probe_id":"q_1b4bdd327365","state":"omitted","text":"privacy loss distribution characterization and privacy profile formulation for (ε,δ)-DP and RDP"}
+{"component_id":"co_a3a26f1dc8ef66bb92ed0f97","probe_id":"q_1b4bdd327365","state":"kept","text":"privacy-boosting wrapper for noise-adding mechanisms (raising probability of a preferred output subset while enlarging overall variance)"}
+{"component_id":"co_2a3708bd51ccd63b88fc770c","probe_id":"q_1b6a599fcb42","state":"omitted","text":"classification models predicting clinical outcome"}
+{"component_id":"co_ea606538c346853f5d2fe421","probe_id":"q_1b6a599fcb42","state":"kept","text":"explainable AI techniques producing interpretable cell-specific scores"}
+{"component_id":"co_fda0c8593b1aeb070579cc71","probe_id":"q_1b6a599fcb42","state":"omitted","text":"statistical framework for association and interaction testing"}
+{"component_id":"co_7e1e68e34af39edc39002140","probe_id":"q_1c11b4360df4","state":"omitted","text":"data prefetching of features likely needed in the future, with precise prediction and parameter optimization"}
+{"component_id":"co_b43db0ce4e723912b1073cc0","probe_id":"q_1c11b4360df4","state":"kept","text":"data deepening: sequential feature-by-feature offloading in importance order (e.g., PCA) with early termination, including stopping criteria for SVM binary and DNN multi-class classifiers"}
+{"component_id":"co_21fa5356d4f47132cc107589","probe_id":"q_1c4751f7fd58","state":"kept","text":"Dataset of human explanations (free-text rationales and highlighted annotations) for commonsense reasoning"}
+{"component_id":"co_4956a8adc3001f32a7489653","probe_id":"q_1c4751f7fd58","state":"omitted","text":"Framework that trains language models to auto-generate explanations used in training and inference"}
+{"component_id":"co_685d112c44af6deae7736379","probe_id":"q_1c4751f7fd58","state":"omitted","text":"Study of human and auto-generated explanations including transfer to out-of-domain tasks"}
+{"component_id":"co_de1813ab6fef6486c6f2aa2e","probe_id":"q_1cdb52591acd","state":"omitted","text":"Predictive modeling with random forest regression and logistic regression under fivefold cross-validation to derive the prediction rule"}
+{"component_id":"co_fa3041c3d967a0ec33442582","probe_id":"q_1cdb52591acd","state":"kept","text":"Random forest variable screening/ranking of candidate predictors"}
+{"component_id":"co_7fd2c8e0aa3eab5f0cf5934f","probe_id":"q_1d5d1452b48f","state":"kept","text":"Video annotation protocol extending Localized Narratives to video (narrating while moving the mouse, word-to-trace grounding, handling multi-actor and object interactions)"}
+{"component_id":"co_a6bbf69a1231b21252150ebb","probe_id":"q_1d5d1452b48f","state":"omitted","text":"Benchmark for video narrative grounding"}
+{"component_id":"co_d7b656d16c4cea8a197ded74","probe_id":"q_1d5d1452b48f","state":"omitted","text":"Benchmark for video question answering"}
+{"component_id":"co_e345f214456c6ffc9847b63e","probe_id":"q_1d5d1452b48f","state":"omitted","text":"Annotated collection of 20k videos from three existing datasets"}
+{"component_id":"co_3885ed6fa6d627520134c343","probe_id":"q_1e43f39d12a4","state":"kept","text":"Sub-monolayer surface additivation of polyamide 12 powder with carbon nanoparticles (0.005 and 0.05 vol%)"}
+{"component_id":"co_c1cf97691e19872b95adf943","probe_id":"q_1e43f39d12a4","state":"omitted","text":"Dry coating additivation route"}
+{"component_id":"co_cb89bad9c0e8e17f84f5fc6a","probe_id":"q_1e43f39d12a4","state":"omitted","text":"Colloidal additivation route"}
+{"component_id":"co_5500577343a8e59a1d584fd1","probe_id":"q_1e60ca876660","state":"omitted","text":"three-phalanx under-actuated two-finger gripper layout"}
+{"component_id":"co_561765655960b32ec618795c","probe_id":"q_1e60ca876660","state":"omitted","text":"parallel four-bar linkage for maintaining grip angle and passive behavior in pinch grips"}
+{"component_id":"co_887fa415c4cfb7da4e421f84","probe_id":"q_1e60ca876660","state":"omitted","text":"fingertip force vector and mobility analysis"}
+{"component_id":"co_cd3b5a5dfe79362bf622beaf","probe_id":"q_1e60ca876660","state":"kept","text":"passive-locking mechanism using an eight-bar linkage (environment adaptation, secure grasp, holding passive joint angle after grasp)"}
+{"component_id":"co_fae4d04f2e045f2104aa0e40","probe_id":"q_1e60ca876660","state":"omitted","text":"kinematic analysis of operating range and gripping force"}
+{"component_id":"co_347baf430b301b6cd872f9f0","probe_id":"q_1f3f6118c2ab","state":"omitted","text":"online document spoofing and phishing case studies"}
+{"component_id":"co_6e6cefb835b9ea90b771aa83","probe_id":"q_1f3f6118c2ab","state":"kept","text":"GPT-4.1-based content refinement tool within the agent-based defense"}
+{"component_id":"co_9a6fa8f140fda4df68120bdd","probe_id":"q_1f3f6118c2ab","state":"omitted","text":"URL detector"}
+{"component_id":"co_ac094b86553b1c4933d4372a","probe_id":"q_1f3f6118c2ab","state":"omitted","text":"comparison with traditional search engines"}
+{"component_id":"co_fd407f3b6fd6a2c2f25064b5","probe_id":"q_1f3f6118c2ab","state":"omitted","text":"safety risk quantification with threat model, risk types and query types"}
+{"component_id":"co_0026b52d5d3325554834db37","probe_id":"q_2082a5851deb","state":"kept","text":"maximum rate scheduler selecting the user with the highest rate/modulation order instead of highest SNR"}
+{"component_id":"co_041faa80b5ec38ad19e34f85","probe_id":"q_2082a5851deb","state":"omitted","text":"simple calculation of SNR thresholds for adaptive modulation in impulsive noise under a target SER"}
+{"component_id":"co_1f818ab00a46a7385c894e9a","probe_id":"q_209bcb501427","state":"omitted","text":"global context gathering module for lane feature enhancement"}
+{"component_id":"co_ca9a71c06cf0b147cb7ab2ff","probe_id":"q_209bcb501427","state":"kept","text":"cross-layer refinement: detect lanes with high-level features, then refine with low-level features"}
+{"component_id":"co_f506f253415f3df7b384a70b","probe_id":"q_209bcb501427","state":"omitted","text":"loss that regresses the lane line as a whole unit"}
+{"component_id":"co_16bbc8f547b3cade53719fa1","probe_id":"q_229b4ac4aeee","state":"kept","text":"analytical expression for the screened Coulomb potential"}
+{"component_id":"co_5697c6c70ba847bb4ca161ad","probe_id":"q_229b4ac4aeee","state":"omitted","text":"ab initio maximally localized Wannier orbital basis for estimating the effective on-site Hubbard potential, including lattice distortion effects"}
+{"component_id":"co_2e769bbd160316a61882ecce","probe_id":"q_22ccf6b3a0ee","state":"omitted","text":"new dataset simulating unanticipated user needs"}
+{"component_id":"co_77c7ad66de0d21bef7e868a4","probe_id":"q_22ccf6b3a0ee","state":"kept","text":"uncertainty estimation module for response confidence, with confidence-based routing between system reply and human involvement"}
+{"component_id":"co_7d720bba6422348ba3914da7","probe_id":"q_22ccf6b3a0ee","state":"omitted","text":"selection of the most effective training data for online updates"}
+{"component_id":"co_b8fa2d8a60e15d2a5f3facb1","probe_id":"q_22ccf6b3a0ee","state":"omitted","text":"online learning module that learns from human intervention"}
+{"component_id":"co_1adc3fdd36857817f46e25d3","probe_id":"q_24d8c57fe19b","state":"omitted","text":"Aggregated non-conformity score function adaptive to input graphs and aware of conformal inference"}
+{"component_id":"co_5b39bc4a2e2ff26f5be38358","probe_id":"q_24d8c57fe19b","state":"omitted","text":"Conformal prediction framework for graph-level OOD detection with false positive rate control"}
+{"component_id":"co_b6b25f2d777cdf77475958bd","probe_id":"q_24d8c57fe19b","state":"kept","text":"Adaptive data augmentation guided by score consistency and representation diversity, generating multiple non-conformity scores"}
+{"component_id":"co_27507156fbcf8fa5ce4b5b26","probe_id":"q_256092c641a7","state":"kept","text":"Concept of improvised marketing interventions (real-time social media actions tied to an external event)"}
+{"component_id":"co_53e63a907d4c002ff923242b","probe_id":"q_256092c641a7","state":"omitted","text":"Timeliness or unanticipation as an amplifying feature"}
+{"component_id":"co_6371e67cf4c98c4ca198892e","probe_id":"q_256092c641a7","state":"omitted","text":"Humor as an amplifying feature"}
+{"component_id":"co_c9589accab24d82c51c4eb2e","probe_id":"q_256092c641a7","state":"omitted","text":"Quick wit theoretical framing"}
+{"component_id":"co_1fcbb7cee7f18e19404b2ebb","probe_id":"q_264c3b2361be","state":"omitted","text":"Graph-based representation of the navigation state replacing the vector state"}
+{"component_id":"co_d79eef4298697fde87ac216a","probe_id":"q_264c3b2361be","state":"kept","text":"Reinforced layout clues miner (reinforcement-learning-based mining and detection of the crucial layout graph)"}
+{"component_id":"co_e96278c0babf538156cb7dc4","probe_id":"q_264c3b2361be","state":"omitted","text":"Structured evolving module that maintains and evolves the graph state to learn object-level spatial-temporal relationships"}
+{"component_id":"co_95b675cee5d6a1f1f8bff538","probe_id":"q_2755ffd09aaf","state":"omitted","text":"adaptive threshold estimation"}
+{"component_id":"co_cc8d488d9344734b77923898","probe_id":"q_2755ffd09aaf","state":"kept","text":"dual-detector architecture with two separate TEO-based detectors for high-noise and low-noise scenarios"}
+{"component_id":"co_03f7d4b86f9aa8d8f6098438","probe_id":"q_28c2270991da","state":"omitted","text":"hierarchical Transformer dialogue context encoder"}
+{"component_id":"co_2a81413323f4c113ec86b1ff","probe_id":"q_28c2270991da","state":"omitted","text":"joint learning of satisfaction estimation and dialogue act recognition"}
+{"component_id":"co_5e5d596eac08a3cb303faa6d","probe_id":"q_28c2270991da","state":"omitted","text":"two task-adaptive in-domain pre-training strategies"}
+{"component_id":"co_8bae8bd49e16ce77b74ba98a","probe_id":"q_28c2270991da","state":"kept","text":"sequential transition modeling of content and act features for satisfaction prediction"}
+{"component_id":"co_e53f9d1b89664cd157716cec","probe_id":"q_28c2270991da","state":"omitted","text":"supervised and unsupervised dialogue act variants"}
+{"component_id":"co_94e4feea4de4ba2477bbbad6","probe_id":"q_294df731d627","state":"omitted","text":"new composition theorem for combining per-step analyses across a whole training run"}
+{"component_id":"co_c41b29abecfd4ee2f060f377","probe_id":"q_294df731d627","state":"kept","text":"per-step privacy analysis that depends on the distribution of model updates from the training dataset"}
+{"component_id":"co_8ee85264e7aa0412f3b787ba","probe_id":"q_29eb373c7b1c","state":"omitted","text":"sparsity-exploiting computation (Cholesky decomposition, approximate minimum degree permutation, order reuse, rank-1 update)"}
+{"component_id":"co_cf1b4d6e93b169a3493d4876","probe_id":"q_29eb373c7b1c","state":"kept","text":"graph-topological formulation linking D-optimality to pose-graph tree connectivity, casting anchor selection as submatrix selection on the reduced weighted Laplacian and as cardinality-constrained submodular maximization"}
+{"component_id":"co_fcbf85584eafc539760623cc","probe_id":"q_29eb373c7b1c","state":"omitted","text":"two greedy algorithms with performance guarantee for the submodular problem"}
+{"component_id":"co_1e98b14a865ff6cb22d12ba8","probe_id":"q_2c2a3e33bee9","state":"omitted","text":"constrained empirical risk minimization formulation of the filters providing exact constraint enforcement"}
+{"component_id":"co_1eee7e7f759d40b926370bb7","probe_id":"q_2c2a3e33bee9","state":"kept","text":"CNN whose convolutional filters are strictly constrained to be wavelets and updated during training into task-optimized wavelets"}
+{"component_id":"co_18bcd9989bdb0041356c76e0","probe_id":"q_2cdbee4e0cd5","state":"omitted","text":"relaxed alternating optimization process using Lagrange multiplier, matrix inversion lemma, SDR and BnB"}
+{"component_id":"co_3763ddcbc806d26044023859","probe_id":"q_2cdbee4e0cd5","state":"omitted","text":"sufficient conditions proof for rank-one SDR solutions"}
+{"component_id":"co_39568621d84c36add55a6f01","probe_id":"q_2cdbee4e0cd5","state":"kept","text":"geometric relationship between channel model and user location"}
+{"component_id":"co_649bc544ed99dde9efe3148a","probe_id":"q_2cdbee4e0cd5","state":"omitted","text":"worst-case robust beamforming optimization formulation for BS beamformer and RIS phase shifts"}
+{"component_id":"co_a6f5f828ff88bc4f16254d1f","probe_id":"q_2cdbee4e0cd5","state":"kept","text":"approximate CSI error bound derived from location error region"}
+{"component_id":"co_d3c5990b984ef717e8df248f","probe_id":"q_2cdbee4e0cd5","state":"omitted","text":"modified BnB for arbitrary phase-shift value constraints"}
+{"component_id":"co_099c83742f9d4a9e557597bf","probe_id":"q_2ea37f69b081","state":"kept","text":"inference-time traversal of the item representation space from the reference item along the modification direction to retrieve a gradual item sequence"}
+{"component_id":"co_3c5c6cdd9b0f274edfdf6452","probe_id":"q_2ea37f69b081","state":"omitted","text":"weakly-supervised learning of a disentangled item representation from user-item interaction data"}
+{"component_id":"co_a1d2bdfbabf98335ea4cd3e5","probe_id":"q_2ea37f69b081","state":"omitted","text":"grounding attribute semantics to dimensions of the item representation"}
+{"component_id":"co_77fcb283ff8e4736209c09a6","probe_id":"q_2f0264c6c9d4","state":"kept","text":"semantic-secure symmetric prefix predicate encryption primitive and its construction"}
+{"component_id":"co_a89594517bbd96d2586cbbb6","probe_id":"q_2f0264c6c9d4","state":"omitted","text":"generic framework adding prefix search to dynamic SSE supporting only full keyword search"}
+{"component_id":"co_ad39133b7aa2e0f9ffbea5be","probe_id":"q_2f0264c6c9d4","state":"omitted","text":"dynamic prefix searchable encryption extension with forward and backward privacy using hash and XOR"}
+{"component_id":"co_17eb19c653b144c934cd7552","probe_id":"q_2f4093535b21","state":"kept","text":"Cauchy loss as robust discrepancy measure between observed and predicted QoS values"}
+{"component_id":"co_b668c5e1cd32f8309533932d","probe_id":"q_2f4093535b21","state":"omitted","text":"Time-aware extension using temporal information"}
+{"component_id":"co_310ada7c19c684689dfbf0cb","probe_id":"q_30c714e5f295","state":"omitted","text":"iterative multi-dimensional contract design for incentive mechanism"}
+{"component_id":"co_ccb95042eb806dbfa1d8189c","probe_id":"q_30c714e5f295","state":"kept","text":"semantic extraction algorithms on sensing IoT devices to reduce transmitted data"}
+{"component_id":"co_ce8b6dce9911bf7e065e221a","probe_id":"q_30c714e5f295","state":"omitted","text":"new multi-agent reinforcement learning variant for solving the contract problem"}
+{"component_id":"co_0117e6ce62b3e4a907c471d0","probe_id":"q_30d91cf39484","state":"omitted","text":"generic proof-of-training construction guided by the criterion"}
+{"component_id":"co_60f74e2d1c229fc149290573","probe_id":"q_30d91cf39484","state":"kept","text":"formal attack modeling with theoretical analysis of honest vs forged records, yielding a universal distinction criterion"}
+{"component_id":"co_acd2c9ab5914a700704558de","probe_id":"q_30d91cf39484","state":"omitted","text":"use of trajectory matching algorithms from data distillation in the construction"}
+{"component_id":"co_27c3246965cb0e286789d5c9","probe_id":"q_3193f91189f0","state":"omitted","text":"cross-view attention for feature interaction across viewpoints"}
+{"component_id":"co_9396b385e4f4811b698db7bb","probe_id":"q_3193f91189f0","state":"omitted","text":"3D-aware bi-projection encoder for mitigating panoramic distortions"}
+{"component_id":"co_af5c7d2225e327b19b4d80bb","probe_id":"q_3193f91189f0","state":"kept","text":"spherical cost volume built via spherical sweep for multi-view matching in the spherical domain"}
+{"component_id":"co_ebcacdd0350f9e23506c7520","probe_id":"q_31ed222ea80b","state":"omitted","text":"spatio-temporal attention mechanism fusing fine-grained context with coarse features"}
+{"component_id":"co_f9d8da72aa7b77720744f992","probe_id":"q_31ed222ea80b","state":"kept","text":"learned temporal downsampling layer that estimates frame importance to extract coarse features"}
+{"component_id":"co_23ff85f53ec49d8a01c34f53","probe_id":"q_32c5962fdea8","state":"omitted","text":"Proactive brand moderation that attenuates the disengagement response"}
+{"component_id":"co_5732233d4d3dce3b79a5579d","probe_id":"q_32c5962fdea8","state":"kept","text":"Vicarious-shame pathway from self–brand connection and socially unacceptable (profane) brand mentions to distancing motivation and disengagement"}
+{"component_id":"co_3814f8afa6d0fc0c68bd88d7","probe_id":"q_3344300b50a9","state":"kept","text":"reverse engineering of the proctoring suites to analyze anti-cheating measures and user security risks"}
+{"component_id":"co_b87e4f71922169226cc6bbfe","probe_id":"q_3344300b50a9","state":"omitted","text":"evaluation of facial recognition classifiers for accuracy and skin-tone bias in cheating flags"}
+{"component_id":"co_cbca0268c524602597dc9b23","probe_id":"q_3344300b50a9","state":"omitted","text":"recommendations to improve integrity and fairness"}
+{"component_id":"co_31792663a1cfe8efbe6743cc","probe_id":"q_3421af6dcd09","state":"omitted","text":"hybrid beamforming-based UM-MIMO ODDM input-output relation"}
+{"component_id":"co_4a3b16029c0196e5ed44c85c","probe_id":"q_3421af6dcd09","state":"kept","text":"multi-dimension sensing algorithm for azimuth, elevation, range, and velocity"}
+{"component_id":"co_94ed0553392d5ff64c3378b4","probe_id":"q_3421af6dcd09","state":"omitted","text":"sensing-prioritized decoupling of optimization goals (CRLB minimization via dynamic beam scanning at the sensing combiner and independent spectral efficiency maximization with stable precoder beams)"}
+{"component_id":"co_31beff05bcfc20d0563a809b","probe_id":"q_342eb49f44ae","state":"omitted","text":"user representation refiner fusing preferences collected during elicitation"}
+{"component_id":"co_b92f0898c690b98dcd1f4c58","probe_id":"q_342eb49f44ae","state":"kept","text":"greedy NDCG attribute selector for preference elicitation"}
+{"component_id":"co_0a996399491b60aea33105d9","probe_id":"q_34593820548d","state":"omitted","text":"single-view 3D reconstruction benchmark"}
+{"component_id":"co_741bbe77d2656880c72546e4","probe_id":"q_34593820548d","state":"kept","text":"large-scale dataset pairing catalog images, metadata, and artist-created 3D models with complex geometry and physically-based materials for real household objects"}
+{"component_id":"co_9248d8af8f7e2e19958a0eb6","probe_id":"q_34593820548d","state":"omitted","text":"cross-domain multi-view object retrieval benchmark"}
+{"component_id":"co_d89a4679ab20eb87aa20ef8c","probe_id":"q_34593820548d","state":"omitted","text":"material estimation benchmark"}
+{"component_id":"co_11f57eb663cf36c97e554e13","probe_id":"q_3528f636872c","state":"kept","text":"rotation-invariant 3D geometric descriptor learning"}
+{"component_id":"co_4f2e0b2c7d735b6cd20f2dca","probe_id":"q_3528f636872c","state":"omitted","text":"attention-based cross-modal fusion of RGB and geometric information"}
+{"component_id":"co_71ba28adff5bb861f8ee8b0c","probe_id":"q_3528f636872c","state":"omitted","text":"matching loss using the RGB-learned latent space to guide descriptor learning"}
+{"component_id":"co_454c0c8e85998d32c70e78ea","probe_id":"q_35d5fc7f9704","state":"omitted","text":"masked attention for pooling information throughout the architecture"}
+{"component_id":"co_aa4debb7410858d54a2b288f","probe_id":"q_35d5fc7f9704","state":"kept","text":"graph representation of the robot body with sensors and actuators"}
+{"component_id":"co_265ee070d467930bdbb25ccc","probe_id":"q_36f7f9800ada","state":"omitted","text":"Extracting new prediction features from high-resolution measurement data"}
+{"component_id":"co_76386e56f394f18cd2117330","probe_id":"q_36f7f9800ada","state":"kept","text":"Deep Q-Network predictor with enhanced experience replay to lower sample requirements"}
+{"component_id":"co_db1454fcf2c1a2368dc3737d","probe_id":"q_36f7f9800ada","state":"omitted","text":"Collecting raw spectrum data at the same resolution as scheduling"}
+{"component_id":"co_8df1dc7ce26611c14f0bf251","probe_id":"q_37c856277a3a","state":"omitted","text":"sphere-guided exclusion of empty volume from ray marching without extra network forward passes"}
+{"component_id":"co_bc8890d3ce4619d5fd4b879e","probe_id":"q_37c856277a3a","state":"kept","text":"coarse sphere-based surface reconstruction trained jointly with the implicit function"}
+{"component_id":"co_3c5c352593974d53d2426de3","probe_id":"q_37d4cdd9b78b","state":"omitted","text":"training a feed-forward policy to imitate TAMP solver output"}
+{"component_id":"co_74057c9f1d52a0542dc666f3","probe_id":"q_37d4cdd9b78b","state":"omitted","text":"hierarchical policy architecture using partially trained policies to speed up the TAMP solver"}
+{"component_id":"co_d708ad9a6dbda8631e3b8344","probe_id":"q_37d4cdd9b78b","state":"kept","text":"asynchronous distributed TAMP solver producing supervision data quickly"}
+{"component_id":"co_47cea6de8fe3dc4b5a83ca90","probe_id":"q_38369e503d15","state":"omitted","text":"solving watermark parameters by exploiting the untrainable nature of on-device models"}
+{"component_id":"co_ffe448f411c0db21a8840c7d","probe_id":"q_38369e503d15","state":"kept","text":"automatic reconstruction of writable counterparts of read-only on-device models"}
+{"component_id":"co_3bbc13d68b63cff2b55b2db3","probe_id":"q_38529c4e00af","state":"omitted","text":"mathematical programming approach to diversify recommendations"}
+{"component_id":"co_c1a6756b7fbb7fa27e1287c1","probe_id":"q_38529c4e00af","state":"kept","text":"machine learning recommender system sending push notifications to likely volunteers for each rescue"}
+{"component_id":"co_e34fd777da8bd3e3cdb1604a","probe_id":"q_38529c4e00af","state":"omitted","text":"online algorithm for dynamically selecting volunteers without knowledge of future rescues"}
+{"component_id":"co_2d888af358d188f54bf2b23e","probe_id":"q_3950fdc6b66f","state":"kept","text":"Price of Anarchy upper and lower bounds for greedy+GSP, greedy+VCG, and optimal+GSP auctions"}
+{"component_id":"co_864f1119fe06cd229733f351","probe_id":"q_3950fdc6b66f","state":"omitted","text":"Bayes-Nash equilibrium characterization for two-player two-slot instances (revenue hierarchy and equivalence)"}
+{"component_id":"co_d1560e39790062a10df5d676","probe_id":"q_3950fdc6b66f","state":"omitted","text":"no-regret learning simulations with real advertising bidding data"}
+{"component_id":"co_debcd62af9184009119f8e04","probe_id":"q_396aae0ff88b","state":"kept","text":"multi-property simultaneous pre-training of a graph neural network for generalized models"}
+{"component_id":"co_f5739058a10b96168c1d3244","probe_id":"q_396aae0ff88b","state":"omitted","text":"pair-wise pre-training/fine-tuning strategy study (dataset sizes, fine-tuning strategies, hyperparameters)"}
+{"component_id":"co_21aec90505be339bd47053b4","probe_id":"q_3a6668c4537e","state":"kept","text":"Learning reusable skills from large offline multi-task datasets of prior experience"}
+{"component_id":"co_2df174737febd07934880ca1","probe_id":"q_3a6668c4537e","state":"omitted","text":"Demonstration-guided RL algorithm that follows demonstrated skills instead of primitive actions"}
+{"component_id":"co_3407f1489aa4762ba5f48f1f","probe_id":"q_3c21c738354d","state":"omitted","text":"language-agnostic fully neural text analysis pipeline"}
+{"component_id":"co_671210e8813366196dee52f8","probe_id":"q_3c21c738354d","state":"omitted","text":"single neural architecture trained across many datasets and languages"}
+{"component_id":"co_fe4341c28853f3d67915483f","probe_id":"q_3c21c738354d","state":"kept","text":"native Python interface to Java Stanford CoreNLP software"}
+{"component_id":"co_410fd5a45b71ebe4df4f28d7","probe_id":"q_3c8db6fcedc7","state":"omitted","text":"adaptive supervision by matching each ground truth with an interaction prediction"}
+{"component_id":"co_514f37bff839ca2744cf12fb","probe_id":"q_3c8db6fcedc7","state":"omitted","text":"instance-aware attention module passing instance-branch features to the interaction branch"}
+{"component_id":"co_b34c206156125b374552a1af","probe_id":"q_3c8db6fcedc7","state":"omitted","text":"parallel instance and interaction branches in a one-stage framework"}
+{"component_id":"co_ebf30493ede409bcc6544f56","probe_id":"q_3c8db6fcedc7","state":"kept","text":"learnable interaction query set mapped to interaction prediction set by transformer, with per-query multi-head co-attention aggregation over global context"}
+{"component_id":"co_8578d0bcfcddc5514d1dc01d","probe_id":"q_3cd77aae3d94","state":"kept","text":"Multi-candidate cross-encoding model that jointly encodes and scores K candidate types in a single forward pass"}
+{"component_id":"co_970608903d5fa60f58d3c81e","probe_id":"q_3cd77aae3d94","state":"omitted","text":"Recall stage that prunes the large type set"}
+{"component_id":"co_e33df63093ebab6731cb2cc0","probe_id":"q_3cd77aae3d94","state":"omitted","text":"Expand stage that generates K relevant candidate types"}
+{"component_id":"co_075232e3f4b2448b0528839e","probe_id":"q_3cf766e80c1d","state":"omitted","text":"Random Forest classifier"}
+{"component_id":"co_1cc249b2733dae13dd3e26aa","probe_id":"q_3cf766e80c1d","state":"omitted","text":"SVM classifier"}
+{"component_id":"co_4c7513e5c8ed6fd53b8eba95","probe_id":"q_3cf766e80c1d","state":"omitted","text":"first-principles confirmation of predicted candidates"}
+{"component_id":"co_6855a7e026e3b3f0bcb56c4a","probe_id":"q_3cf766e80c1d","state":"omitted","text":"balanced training dataset"}
+{"component_id":"co_77e97cfb66345c906428d5bf","probe_id":"q_3cf766e80c1d","state":"omitted","text":"validation on unseen binary compounds"}
+{"component_id":"co_b5c323e9ef232452f3a0d3a0","probe_id":"q_3cf766e80c1d","state":"kept","text":"element-occurrence frequency-based statistical descriptors computed from chemical formula, independent of crystal symmetry"}
+{"component_id":"co_cd58dacd6e72ff4d5e7067fd","probe_id":"q_3cf766e80c1d","state":"omitted","text":"physical post-processing filters"}
+{"component_id":"co_f54865ddb87fc503b089561f","probe_id":"q_3cf766e80c1d","state":"omitted","text":"5-fold cross-validation"}
+{"component_id":"co_082319ebda605a4533d670f2","probe_id":"q_3d95eb64b69a","state":"kept","text":"hard-attention seq2seq model enforcing strict monotonicity with latent alignment learned jointly with transduction"}
+{"component_id":"co_6365630d6422d32a808f1a77","probe_id":"q_3d95eb64b69a","state":"omitted","text":"dynamic-programming exact marginalization over all monotonic alignments"}
+{"component_id":"co_3b9ce06656b8c92267827ebd","probe_id":"q_3d9da7e9b531","state":"omitted","text":"Adverse Chameleon attack"}
+{"component_id":"co_4f39c8a3d59c41e487d0dbcf","probe_id":"q_3d9da7e9b531","state":"omitted","text":"Chameleon attack"}
+{"component_id":"co_b08690250c21301bdd213628","probe_id":"q_3d9da7e9b531","state":"kept","text":"Camouflager encoder-decoder model that disguises hijacking-task samples as look-alikes of the original training data"}
+{"component_id":"co_0ae70dcc0d57fb495b096cec","probe_id":"q_3e09e02009c5","state":"kept","text":"multi-criteria token fusion using similarity, informativeness, and fused-token size, applied gradually"}
+{"component_id":"co_6dce76ef91aeb46bf1aa7217","probe_id":"q_3e09e02009c5","state":"omitted","text":"training with a token reduction consistency objective"}
+{"component_id":"co_bd8582a4ef84036162c23edd","probe_id":"q_3e09e02009c5","state":"omitted","text":"one-step-ahead attention for measuring token informativeness"}
+{"component_id":"co_b816753bf56c782bdad4171f","probe_id":"q_3e1bde0adc7f","state":"omitted","text":"Expert annotation of pathology and background objects with inter-rater reliability study"}
+{"component_id":"co_eff6233db31e9d9228beea6d","probe_id":"q_3e1bde0adc7f","state":"kept","text":"Transfer-learning CNN patch classifier for Lewy-type synucleinopathy detection"}
+{"component_id":"co_fcfb7f6b0084ee6fef523525","probe_id":"q_3e1bde0adc7f","state":"omitted","text":"Logistic regression on features engineered from slide-level CNN predictions for PD status and stage"}
+{"component_id":"co_013cc568bb40b16adea71a32","probe_id":"q_3e86c2bab4bd","state":"omitted","text":"ARPES mapping of band structure near the Fermi level"}
+{"component_id":"co_263c7534df169d9425b5ecf7","probe_id":"q_3e86c2bab4bd","state":"kept","text":"orbital-resolved band structure calculations used to assign orbital character to measured band dispersions"}
+{"component_id":"co_4c0d2cc198cb4d22bd81a5e4","probe_id":"q_3e86c2bab4bd","state":"omitted","text":"partial density of states calculation"}
+{"component_id":"co_56f5f24b8ef525418e2750c9","probe_id":"q_3e86c2bab4bd","state":"omitted","text":"DFT band structure calculation and comparison of flat bands"}
+{"component_id":"co_7884c6349b3b82e23a5a20cc","probe_id":"q_3e86c2bab4bd","state":"omitted","text":"photon-energy-dependent ARPES for out-of-plane dispersions"}
+{"component_id":"co_714f211b8b737b970ca1e1a0","probe_id":"q_3fb4d1e9907f","state":"kept","text":"Shapley-value-based (SHAP) interpretation of the model at patient and population levels"}
+{"component_id":"co_7d1d905c31181e3f541d3bb2","probe_id":"q_3fb4d1e9907f","state":"omitted","text":"Deep neural network for arrhythmia classification from 12-lead ECG"}
+{"component_id":"co_1566648dd43f0528fb52982c","probe_id":"q_3fc62a9cf131","state":"kept","text":"end-to-end deep neural network training with data-scarcity techniques and supplementary data from diverse biomedical assays"}
+{"component_id":"co_45c6ed64be86775c49a08e95","probe_id":"q_3fc62a9cf131","state":"omitted","text":"using model predictions to identify and prioritize compounds for in vitro testing"}
+{"component_id":"co_3fa4fe1ca66bd788fe015d5b","probe_id":"q_402c9b993daa","state":"omitted","text":"incentive-aligned experimental paradigm with sequential airline choices in a stylized frequent traveler task"}
+{"component_id":"co_771e8cb462c16549ba1bbedd","probe_id":"q_402c9b993daa","state":"kept","text":"approximate dynamic programming model of bounded rationality with segmentation of participants into strategy-based segments"}
+{"component_id":"co_632eb58c93402758362cfe16","probe_id":"q_414874344ee5","state":"omitted","text":"zero-shot deployment on a novel mobile manipulator"}
+{"component_id":"co_d14e0fb89914032605a1a006","probe_id":"q_414874344ee5","state":"omitted","text":"co-training manipulation with navigation data"}
+{"component_id":"co_d3c738c2107dc60db761d0ba","probe_id":"q_414874344ee5","state":"omitted","text":"framing navigation and manipulation as a single goal-reaching task"}
+{"component_id":"co_e6e699d06c71a331d1a45e46","probe_id":"q_414874344ee5","state":"kept","text":"single goal-conditioned policy trained on data from arms, quadcopters, quadrupeds, and mobile bases"}
+{"component_id":"co_ecbffa6f2040e8f1214eeb0b","probe_id":"q_42324d52c5b8","state":"kept","text":"Occludin localized on lipid droplet membrane and binding BTN1a1 and XOR via its C-terminus"}
+{"component_id":"co_fec0a832b2ced0437bd6e6b8","probe_id":"q_42324d52c5b8","state":"omitted","text":"Src kinase phosphorylation of Occludin as an upstream regulatory step"}
+{"component_id":"co_95cb6e18cfe5e6722bd1f086","probe_id":"q_42b919b3c1a3","state":"kept","text":"causal-model-based counterfactual relation generation (context, treatment, outcome)"}
+{"component_id":"co_a9fdc42826db1a663bdb6fb6","probe_id":"q_42b919b3c1a3","state":"omitted","text":"incorporating observed and counterfactual relations into the GNN framework to augment entity pair representation learning"}
+{"component_id":"co_082bc5dad6b3bc5d5731807d","probe_id":"q_4415e31aa7aa","state":"omitted","text":"incorporating generated phrase representations into the Transformer translation model"}
+{"component_id":"co_835940ed699218e26c20edf0","probe_id":"q_4415e31aa7aa","state":"kept","text":"attentive phrase representation generation from token representations"}
+{"component_id":"co_2e49814b8062564fb168ebd2","probe_id":"q_4495bdd8164b","state":"omitted","text":"Using the maximum a posteriori sample to reset linearization points in the Gaussian approximation's nonlinear optimization solver"}
+{"component_id":"co_b8e60a8c6a4abaa707e2a4de","probe_id":"q_4495bdd8164b","state":"kept","text":"Particle filter conditioned on Gaussian-approximation robot pose distributions to sample landmark marginals"}
+{"component_id":"co_18268d19cca32131b4f0b8cc","probe_id":"q_44b0be567189","state":"omitted","text":"Conditional knockdown mutant of the catalytic subunit to study invasion and gametocyte deformability"}
+{"component_id":"co_5bdbd6269f68c0f7af949d9b","probe_id":"q_44b0be567189","state":"omitted","text":"Targeted mutagenesis showing PDK1 is required for activation of the catalytic subunit"}
+{"component_id":"co_96ad155fdbf7f4773c7aacb0","probe_id":"q_44b0be567189","state":"omitted","text":"Overexpression of the catalytic subunit to show lethality at early schizogony"}
+{"component_id":"co_a35a53c27f2cb8bae871bf1d","probe_id":"q_44b0be567189","state":"kept","text":"Selection of parasite mutants tolerating elevated catalytic subunit expression, followed by whole genome sequencing to identify the responsible mutations"}
+{"component_id":"co_a60819f39ce1b750dbb28ec0","probe_id":"q_44b0be567189","state":"omitted","text":"Identification of the activation loop residue T189 as the key target"}
+{"component_id":"co_2fc79bbccd154763e9d273f0","probe_id":"q_464c6d1cf4a3","state":"omitted","text":"Architecture-agnostic microarchitectural website fingerprinting across hardware platforms"}
+{"component_id":"co_5b92554098fe26083c95977d","probe_id":"q_464c6d1cf4a3","state":"kept","text":"Attack built purely from CSS and HTML without script execution"}
+{"component_id":"co_a7508dba10e783a7897240aa","probe_id":"q_464c6d1cf4a3","state":"omitted","text":"Sequence of attacks with progressively decreasing JavaScript dependency"}
+{"component_id":"co_d252e4ef384f58b4bdb88949","probe_id":"q_464c6d1cf4a3","state":"omitted","text":"Argument about comprehensive Chrome Zero protections and performance cost"}
+{"component_id":"co_e05399fca1695cc99fd0265e","probe_id":"q_464c6d1cf4a3","state":"omitted","text":"Evaluation in hardened browsers (Tor, DeterFox, Chrome Zero)"}
+{"component_id":"co_0605fbbf8cdaa4c3be66918f","probe_id":"q_4664d2428b5d","state":"omitted","text":"electronic density of states and localization analysis"}
+{"component_id":"co_42ea98bf3000e4e646b89948","probe_id":"q_4664d2428b5d","state":"omitted","text":"thermal conductivity calculation"}
+{"component_id":"co_59a89c1ffb6c3ced3248ea75","probe_id":"q_4664d2428b5d","state":"omitted","text":"structural order comparison with graphite and amorphous carbon"}
+{"component_id":"co_7f1af27805bcd11c9cda3a7d","probe_id":"q_4664d2428b5d","state":"omitted","text":"spatial projection of pi-band charge densities"}
+{"component_id":"co_b4fa05a310c20f92608982d1","probe_id":"q_4664d2428b5d","state":"kept","text":"vibrational mode analysis using phase quotient and mode stretching character"}
+{"component_id":"co_d89f13b373c05e3dd8c82e2a","probe_id":"q_4664d2428b5d","state":"omitted","text":"vibrational density of states as experimental fingerprint"}
+{"component_id":"co_08521c268391944c3bf3c4bf","probe_id":"q_479d465d6ac2","state":"omitted","text":"inverted U-shaped link between initial opportunity magnitude judgment and performance"}
+{"component_id":"co_2929f23d962be77dcc24bae1","probe_id":"q_479d465d6ac2","state":"omitted","text":"bias of calibration by past performance success and experience"}
+{"component_id":"co_382c449130a931d6fa01f9d3","probe_id":"q_479d465d6ac2","state":"omitted","text":"simulation of high-performer and inexperienced-salesperson scenarios"}
+{"component_id":"co_75ce87372d937af136d91041","probe_id":"q_479d465d6ac2","state":"kept","text":"calibration decision strategy (expected benefit adjusted for conversion uncertainty, applied at portfolio level rather than prospect level)"}
+{"component_id":"co_c9b664ec22dc8937d5f0e187","probe_id":"q_479d465d6ac2","state":"omitted","text":"integrated framework combining contingent decision-making and conservation-of-resources theories"}
+{"component_id":"co_41d01e83d0a024c9e34f3953","probe_id":"q_4914895fb008","state":"kept","text":"recommender module with dual graph learning structure on denoised graphs"}
+{"component_id":"co_53996da5eea5d06a8cb1e8e4","probe_id":"q_4914895fb008","state":"omitted","text":"graph contrastive learning task using diffusion-enhanced data augmentation"}
+{"component_id":"co_96292bced97407f4599acdf3","probe_id":"q_4914895fb008","state":"omitted","text":"three kinds of conditions guiding dual graph diffusion"}
+{"component_id":"co_bee155cc2669ef1712293740","probe_id":"q_4914895fb008","state":"omitted","text":"cross-domain signal guidance mechanism"}
+{"component_id":"co_fc396759036ca9f231b2e350","probe_id":"q_4914895fb008","state":"omitted","text":"denoising module with dual diffusion model (multi-step noise diffusion and removal)"}
+{"component_id":"co_248bb25a4518bc14ac865751","probe_id":"q_49560c5d2718","state":"omitted","text":"charging-current-based audio recovery from unaltered standard cables"}
+{"component_id":"co_3e2f55c8b5729c6326dc535f","probe_id":"q_49560c5d2718","state":"omitted","text":"audio signal injection over the power line via modified charging cable"}
+{"component_id":"co_80c35bf15de0ce77a4203661","probe_id":"q_49560c5d2718","state":"kept","text":"switch component triggered stealthily to emulate headphone button press for bypassing speaker verification"}
+{"component_id":"co_83e3762ce05b54646a32dcf0","probe_id":"q_49560c5d2718","state":"omitted","text":"audio spectra extraction and neural network spoken digit classification"}
+{"component_id":"co_d2bf1466c3095276091eee7a","probe_id":"q_49560c5d2718","state":"omitted","text":"simultaneous eavesdropping of smartphone audio output through the modified cable"}
+{"component_id":"co_57e84684dc7256d705cd584a","probe_id":"q_49e70567a42a","state":"omitted","text":"randomized experiment"}
+{"component_id":"co_98071c3367defda2afc2b279","probe_id":"q_49e70567a42a","state":"kept","text":"customer-utility pathway from same-brand additions (quality signaling, learning, brand awareness) leading to positive franchisee performance"}
+{"component_id":"co_ee9c8a96f0576962c8c7068b","probe_id":"q_49e70567a42a","state":"omitted","text":"multi-year proprietary and public hotel data analysis"}
+{"component_id":"co_f974642071da4e55f3eb8e65","probe_id":"q_49e70567a42a","state":"omitted","text":"counterfactual simulations of encroachment under different brand-density markets"}
+{"component_id":"co_09d765a0ff8a8adb5437a93a","probe_id":"q_4ce1656d72a0","state":"omitted","text":"adaptive graph convolutional hashing"}
+{"component_id":"co_0dafd521c0edcce75c9050af","probe_id":"q_4ce1656d72a0","state":"omitted","text":"latent feature dispersion"}
+{"component_id":"co_7a1e720b37af00136b58cb4b","probe_id":"q_4ce1656d72a0","state":"kept","text":"Fourier series decomposition of the hash function for gradient estimation"}
+{"component_id":"co_93289f439ef757855d4f0a00","probe_id":"q_4e96ddcbf082","state":"kept","text":"BIO tag embeddings from entity recognition merged into character/word embeddings"}
+{"component_id":"co_c5f7df8e00f489300ffd3270","probe_id":"q_4e96ddcbf082","state":"omitted","text":"multitask architecture jointly training relation identification (cross-entropy loss) and relation classification (ranking loss)"}
+{"component_id":"co_4d746b7519a8bdd6a6171928","probe_id":"q_5023f8173f55","state":"kept","text":"within-hospital matched control selection (1 to up to 4) on age, sex, social deprivation, and admission year"}
+{"component_id":"co_b563a7a0ccca2ed38c750781","probe_id":"q_5023f8173f55","state":"omitted","text":"secondary outcomes at 30 and 365 days and clinical profile description"}
+{"component_id":"co_f82b30282927212219e5bf67","probe_id":"q_5023f8173f55","state":"omitted","text":"Cox regression with adjustment for lifestyle factors, comorbidity, illness severity, organ failure, and admission pathway"}
+{"component_id":"co_7c0fd966c96e18044f882fbe","probe_id":"q_513513141525","state":"omitted","text":"data mining design framework combining the strength model with the prior intrinsic ductility model"}
+{"component_id":"co_9aa8a14b890249a181fa4a80","probe_id":"q_513513141525","state":"omitted","text":"yield strength prediction model built on the lattice distortion modeling"}
+{"component_id":"co_fa21885599d9e505c7303e00","probe_id":"q_513513141525","state":"kept","text":"physics-informed statistical model for high-throughput lattice distortion prediction based on interatomic bonding properties"}
+{"component_id":"co_3ffe6af537f914c7b203aa00","probe_id":"q_51ead7f396c6","state":"omitted","text":"Explicit kinetic and dissipation relations for discrete dislocation and STZ plasticity identifying negative-dissipation conditions"}
+{"component_id":"co_6bc4d393ee03134e897c4905","probe_id":"q_51ead7f396c6","state":"omitted","text":"One-dimensional continuum calculations showing local short-time negative dissipation with overall stability"}
+{"component_id":"co_b5a8a7cf77a3ac84abeb7bf7","probe_id":"q_51ead7f396c6","state":"kept","text":"Non-negative dissipation rate (mechanical Clausius-Duhem inequality) as a restriction on kinetic relations for discrete defect evolution"}
+{"component_id":"co_cfd3b579d5d4ac7084d5e380","probe_id":"q_51ead7f396c6","state":"omitted","text":"Discrete defect plasticity formulation with linear elastic fields and storage/dissipation partition from boundary value problem solution"}
+{"component_id":"co_6b1d236b671984fcac756c21","probe_id":"q_531bd897ee52","state":"kept","text":"optimized microprism-based two-photon calcium imaging of dopamine axon terminals in mPFC"}
+{"component_id":"co_98ed87138001250f4c5510a8","probe_id":"q_531bd897ee52","state":"omitted","text":"machine-learning inference of trial-by-trial cue discrimination from anticipatory licking or facial expressions"}
+{"component_id":"co_b482569b222deb3a0c8a7318","probe_id":"q_531bd897ee52","state":"omitted","text":"long-term longitudinal imaging across classical conditioning with auditory cues paired to reward and aversive stimuli"}
+{"component_id":"co_183e8b46a9682061577bca10","probe_id":"q_544ef584f3ee","state":"kept","text":"utility metric aligning surrogate-data gradients on key parameters with real-data gradients"}
+{"component_id":"co_9b73db3c204234e1e1b954af","probe_id":"q_544ef584f3ee","state":"omitted","text":"joint optimization of privacy and utility metrics"}
+{"component_id":"co_c6e1102e2fa11a97e9dac9c2","probe_id":"q_544ef584f3ee","state":"omitted","text":"privacy metric enlarging semantic gap between robust data and client data"}
+{"component_id":"co_0a21050746850c5148e51eff","probe_id":"q_54e4f4f5e0f8","state":"omitted","text":"cache-efficient data structures"}
+{"component_id":"co_5ea89f2849c3ad9f35917a91","probe_id":"q_54e4f4f5e0f8","state":"kept","text":"worst-case-bounded maximal k-plex enumeration algorithm parameterized by degeneracy"}
+{"component_id":"co_dab81ac3fc4dc984cd7f5545","probe_id":"q_54e4f4f5e0f8","state":"omitted","text":"structural-based pruning rules for size-constrained listing"}
+{"component_id":"co_e98a31ef9a15715d7c13e790","probe_id":"q_54e4f4f5e0f8","state":"omitted","text":"parallel techniques"}
+{"component_id":"co_55b350c3579d19fa7a0b47d1","probe_id":"q_54edd22d4c04","state":"kept","text":"convergence-guaranteed federated learning algorithm with flexible communication compression (including derived convergence bound)"}
+{"component_id":"co_a1cc53033f269d493a4a1bab","probe_id":"q_54edd22d4c04","state":"omitted","text":"bound-guided compression control scheme balancing computing and communication energy"}
+{"component_id":"co_fe2cbb38b3f649d5d868a4a8","probe_id":"q_54edd22d4c04","state":"omitted","text":"per-device adaptive selection of compression parameters"}
+{"component_id":"co_7146fddfd64a6f2b510e5cd9","probe_id":"q_56ebc20417a9","state":"omitted","text":"Reconstruction on unseen point clouds with a frozen network by optimizing a per-point offset to maximize triangle prediction accuracy"}
+{"component_id":"co_93cd88f116525552ca753924","probe_id":"q_56ebc20417a9","state":"kept","text":"Training a neural network to predict surface triangles from local point geometry using uniformly distributed training point clouds"}
+{"component_id":"co_260b7376377962923c9f0db2","probe_id":"q_58095c1c369c","state":"omitted","text":"Double Balancing plug-and-play module for Matthew effect and label distribution shift in self-training"}
+{"component_id":"co_ff10364c80d37ef2c77637a9","probe_id":"q_58095c1c369c","state":"kept","text":"decoupling propagation from transformation in GNNs for long-range signal propagation"}
+{"component_id":"co_81b8cb16cf0f269b854d04b1","probe_id":"q_580efd2b6db4","state":"kept","text":"Spatial-temporal self-attention mechanism integrating spatial and temporal information"}
+{"component_id":"co_d01fc2678444fc0b78cda021","probe_id":"q_580efd2b6db4","state":"omitted","text":"Block-wise spatial-temporal chunk computation strategy with spatial-only complexity"}
+{"component_id":"co_74e07353490a74cc08bc7e7c","probe_id":"q_5835ceff557f","state":"kept","text":"sequence-to-sequence neural keyphrase generation framework that can create absent keyphrases"}
+{"component_id":"co_f797f0fae2a7dac069c47504","probe_id":"q_5835ceff557f","state":"omitted","text":"topic-aware joint modeling of corpus-level latent topic representations"}
+{"component_id":"co_59d6a63add78078e7ab58f89","probe_id":"q_590a5b45da8f","state":"omitted","text":"optimization for contact estimation with a reduced set of manual annotations to determine contact existence"}
+{"component_id":"co_eb13840435b19155be29a6dc","probe_id":"q_590a5b45da8f","state":"kept","text":"VQ-VAE plus self-attention network learning a small set of discrete contact codes that convert motion to contact states and forces"}
+{"component_id":"co_11c80810c1bad0329df48b06","probe_id":"q_5b058c126152","state":"omitted","text":"new critical-price payment rule extended from Myerson payment"}
+{"component_id":"co_1ca387c7281665cfb2651d03","probe_id":"q_5b058c126152","state":"omitted","text":"preemption factor balancing new and ongoing tasks"}
+{"component_id":"co_36446726d29bd155ce7d85ba","probe_id":"q_5b058c126152","state":"omitted","text":"extension of Myerson Theorem to online setting with time-discounting values"}
+{"component_id":"co_b9a507eade994debfeee14ac","probe_id":"q_5b058c126152","state":"kept","text":"dynamic-programming-based greedy per-slot allocation rule"}
+{"component_id":"co_010d0b225f3e47ade8675450","probe_id":"q_5b7317ee1d8c","state":"omitted","text":"optimization design with convergence-analysis-based personalized training strategies under latency and energy constraints"}
+{"component_id":"co_07c812a5592be10a586f5a8e","probe_id":"q_5b7317ee1d8c","state":"kept","text":"model shrinking for local training with adjustable computation cost"}
+{"component_id":"co_0e13179aefb76218e081764b","probe_id":"q_5b7317ee1d8c","state":"omitted","text":"gradient compression for dynamic communication overhead"}
+{"component_id":"co_a8c4ca7a0bb6338da1187e20","probe_id":"q_5b7317ee1d8c","state":"omitted","text":"element-wise enhanced parameter aggregation"}
+{"component_id":"co_39908e1c25bc676c9260add3","probe_id":"q_5df336106ceb","state":"omitted","text":"neural LM discriminatively scoring plausibility of candidate plans to guide the search"}
+{"component_id":"co_81f55d8d0d66ab54fc624e78","probe_id":"q_5df336106ceb","state":"kept","text":"symbolic agent that explores the environment to incrementally build valid candidate plans"}
+{"component_id":"co_0dc5a6fa4138f0c6cb41b91c","probe_id":"q_5f27e8b17a1e","state":"kept","text":"production versus consumption comparison using unweighted and score-weighted Reddit news shares"}
+{"component_id":"co_16e93b1aed5c1ccc915f80ef","probe_id":"q_5f27e8b17a1e","state":"omitted","text":"identification of issues and frames in shared news articles over many years"}
+{"component_id":"co_2260721ddd366b2f0fe98d09","probe_id":"q_5f27e8b17a1e","state":"omitted","text":"measurement of traditional media and social media partisanship"}
+{"component_id":"co_63fdc99f4905f97b3c084274","probe_id":"q_5f27e8b17a1e","state":"omitted","text":"case studies of frames within specific issues separating polarization from reduced exposure"}
+{"component_id":"co_303b10b28e6449338a4299ed","probe_id":"q_5f949f156878","state":"omitted","text":"final tuning strategy"}
+{"component_id":"co_556be31309fec1297884f85a","probe_id":"q_5f949f156878","state":"omitted","text":"periodic correction strategy"}
+{"component_id":"co_6468e8ae5645f41b24f1052b","probe_id":"q_5f949f156878","state":"kept","text":"server-side estimation of client model updates from stored historical global models and client updates during recovery"}
+{"component_id":"co_73c457e050fa99558061ac58","probe_id":"q_5f949f156878","state":"omitted","text":"warm-up strategy using exact client updates"}
+{"component_id":"co_c442d605d83a68138a2ce1a9","probe_id":"q_5f949f156878","state":"omitted","text":"abnormality fixing strategy"}
+{"component_id":"co_3e5004c371df6c391a15afc4","probe_id":"q_5fa3e6091a08","state":"omitted","text":"regularization prior on the iris texture"}
+{"component_id":"co_a284cc8db209561f2276f55d","probe_id":"q_5fa3e6091a08","state":"kept","text":"joint optimization of cornea poses, scene radiance field, and iris texture"}
+{"component_id":"co_66888b979f54cf987534b4be","probe_id":"q_60a635f9001e","state":"omitted","text":"application: identifying cross-category commonalities for collaborations"}
+{"component_id":"co_75f17453bba60ca8cdf9aea7","probe_id":"q_60a635f9001e","state":"kept","text":"online brand collage elicitation platform"}
+{"component_id":"co_7a73ad15786ade3f8544a329","probe_id":"q_60a635f9001e","state":"omitted","text":"application: identifying favorable associations per category"}
+{"component_id":"co_b3a318fd5ae472c911ac70b4","probe_id":"q_60a635f9001e","state":"omitted","text":"application: prototypical brand visuals"}
+{"component_id":"co_c53dced55180236841a761da","probe_id":"q_60a635f9001e","state":"omitted","text":"application: relating associations to brand personality and equity"}
+{"component_id":"co_df8e8251ee389d456d11457b","probe_id":"q_60a635f9001e","state":"omitted","text":"application: exploring brand uniqueness through differentiating associations"}
+{"component_id":"co_f2352520ced952c7086a93bc","probe_id":"q_60a635f9001e","state":"omitted","text":"unsupervised machine-learning and image-processing analysis of collages to derive brand associations"}
+{"component_id":"co_a4478be31a6755e4cd95c6e3","probe_id":"q_60fa38873a91","state":"omitted","text":"geometry-aware consistency regularization aligning object perception region with grasping confidence"}
+{"component_id":"co_a8c7c3d0e8572aa0655bf7c4","probe_id":"q_60fa38873a91","state":"kept","text":"curriculum-scheduled augmentation that progressively increases perturbation difficulty and data diversity"}
+{"component_id":"co_52f46568219a9a393435907c","probe_id":"q_61e11247a1b6","state":"kept","text":"monoclinic unit cell generated by shape transformation of triply periodic minimal surfaces"}
+{"component_id":"co_6725f218b7753dde8818e454","probe_id":"q_61e11247a1b6","state":"omitted","text":"orthorhombic and tetragonal symmetry metamaterials built from the monoclinic cell"}
+{"component_id":"co_a66d09d220b28d25a85bd3e8","probe_id":"q_61e11247a1b6","state":"omitted","text":"additive manufacturing in polylactic acid and quasi-static compression testing"}
+{"component_id":"co_b5a4dc335269adfb664f1714","probe_id":"q_61e11247a1b6","state":"omitted","text":"periodic boundary conditions in finite element analysis for homogenised stiffness tensors"}
+{"component_id":"co_18dbd47c93e76b5dca48a944","probe_id":"q_6267a85dbdf7","state":"omitted","text":"online customer review analysis"}
+{"component_id":"co_2b2cd6f429e988d8494e18da","probe_id":"q_6267a85dbdf7","state":"omitted","text":"deep-learning textual content analysis"}
+{"component_id":"co_92888de521da72e359e01fe3","probe_id":"q_6267a85dbdf7","state":"kept","text":"news article response analysis (volume and sentiment before vs. after endorsement)"}
+{"component_id":"co_b001658c86e3f0a54c86c660","probe_id":"q_6267a85dbdf7","state":"omitted","text":"online product discussion analysis"}
+{"component_id":"co_e894d6d64396b8de487743e4","probe_id":"q_6267a85dbdf7","state":"omitted","text":"research article response analysis"}
+{"component_id":"co_34897d0798cdb0048d3b9d0f","probe_id":"q_6285086ead13","state":"kept","text":"landmark feature convolution module with language-guided multi-directional feature propagation encoding relative spatial relations"}
+{"component_id":"co_b58d6cd6dfad3f656f9bf217","probe_id":"q_6285086ead13","state":"omitted","text":"dynamic max pooling dynamic programming algorithm for lightweight landmark feature extraction"}
+{"component_id":"co_df53cc44b209e62035d8f065","probe_id":"q_6285086ead13","state":"omitted","text":"fusion of landmark contextual information with the target's visual features for grounding"}
+{"component_id":"co_65af0163a2b58815f3d5ed73","probe_id":"q_640a235cbe9d","state":"omitted","text":"Semi-supervised heteroscedastic learning with varying node uncertainty regularization"}
+{"component_id":"co_d44ccc97134e043a69b189a9","probe_id":"q_640a235cbe9d","state":"kept","text":"Encoder-decoder architecture with node distribution modeling for joint importance and uncertainty estimation"}
+{"component_id":"co_f5affb4ebd0ab22c61cd99eb","probe_id":"q_640a235cbe9d","state":"omitted","text":"Pseudo-label generation for unlabeled data"}
+{"component_id":"co_1af2ea68f157e6ef2f3cd53e","probe_id":"q_643ed9bf6bda","state":"kept","text":"entropy as exploration degree used to expand DRL exploration"}
+{"component_id":"co_566658207cb42eb0d28ce3db","probe_id":"q_643ed9bf6bda","state":"omitted","text":"shielding mechanism to avoid wrong DRL actions"}
+{"component_id":"co_374b5dd23331c61e798752c3","probe_id":"q_64e2f7972177","state":"omitted","text":"Transformer-based multimodal learning framework integrating microstructure images, material composition, and process parameters"}
+{"component_id":"co_7cd22709d95b81a010508dfe","probe_id":"q_64e2f7972177","state":"kept","text":"Variational Mode Decomposition preprocessing of wear curves for noise reduction"}
+{"component_id":"co_024eac82332a42b2ef151d7c","probe_id":"q_65b6d5b60a84","state":"omitted","text":"tuning structural redundancy to trade intact capacity for damage tolerance"}
+{"component_id":"co_3af2a8c65cdb312b3089b719","probe_id":"q_65b6d5b60a84","state":"omitted","text":"isotropy constraint for varying or uncertain loads"}
+{"component_id":"co_bfa1a071aeb97a39a539eb7e","probe_id":"q_65b6d5b60a84","state":"kept","text":"fail-safe topology optimization minimizing weight with post-damage effective bulk modulus as the load-bearing measure"}
+{"component_id":"co_04b885b19312c8db52d9e2ae","probe_id":"q_65f6f2a6b8a7","state":"kept","text":"new plaintext encoding schemes enabling arbitrary-precision encrypted-to-encrypted homomorphic comparison"}
+{"component_id":"co_a6568777daaa35ec3abf9458","probe_id":"q_65f6f2a6b8a7","state":"omitted","text":"conversion algorithms between the encoding schemes for composite SQL (filter-aggregation, multi-column synchronized sorting)"}
+{"component_id":"co_2596e09465997de578d9d62b","probe_id":"q_6742da9aca00","state":"omitted","text":"Exclusion restrictions from retail promotional instruments with specification tests"}
+{"component_id":"co_41f0a4c47c3976f2a55be66f","probe_id":"q_6742da9aca00","state":"omitted","text":"Laundry detergent case study"}
+{"component_id":"co_730c96fbc3d825f505b6ac86","probe_id":"q_6742da9aca00","state":"omitted","text":"Welfare analysis of a new product launch"}
+{"component_id":"co_a7b2391d7f26e9ae23e9577e","probe_id":"q_6742da9aca00","state":"kept","text":"Rational-inattention-based discrete-choice demand model separating utility shifters from information evaluation-cost shifters"}
+{"component_id":"co_011a56604778c3b1d0791636","probe_id":"q_67e3e06aa629","state":"omitted","text":"model predictive control-based path following"}
+{"component_id":"co_4bb722fcee700e49dbdeec63","probe_id":"q_67e3e06aa629","state":"omitted","text":"high-precision ultrasonic-based real-time positioning"}
+{"component_id":"co_809c44506358954d246b5d21","probe_id":"q_67e3e06aa629","state":"kept","text":"four-wheel steering modification of the open-source scale vehicle"}
+{"component_id":"co_9f7c185fa190d5a97a5d7d78","probe_id":"q_686a861a66dc","state":"omitted","text":"Expert-written element-aware test sets annotated following the Lasswell communication model"}
+{"component_id":"co_d1cd363fc2cab5ce690e2ee1","probe_id":"q_686a861a66dc","state":"kept","text":"Summary chain-of-thought prompting technique for stepwise summary generation with LLMs"}
+{"component_id":"co_46287cdece633188c241dd38","probe_id":"q_687294e4e647","state":"omitted","text":"covert channels built by remotely observing and modifying global state via header fields"}
+{"component_id":"co_4f70736216e7f5ec3a90fd00","probe_id":"q_687294e4e647","state":"omitted","text":"container co-residence detection using the leaks"}
+{"component_id":"co_6204c9f568a4b77a4c128091","probe_id":"q_687294e4e647","state":"omitted","text":"exfiltration via the firewall itself"}
+{"component_id":"co_66948d88c33514c9a78c3227","probe_id":"q_687294e4e647","state":"omitted","text":"exfiltration via a DMZ host"}
+{"component_id":"co_7286c7a889f8209ccb59a010","probe_id":"q_687294e4e647","state":"omitted","text":"exfiltration via co-resident containers"}
+{"component_id":"co_92ea8e5898b3bc8123229896","probe_id":"q_687294e4e647","state":"omitted","text":"non-disruptive attack design"}
+{"component_id":"co_e555c313fa2d214cd2c3bb99","probe_id":"q_687294e4e647","state":"omitted","text":"host alias resolution using the leaks"}
+{"component_id":"co_eae56989a2e1926c4936704d","probe_id":"q_687294e4e647","state":"kept","text":"analysis of protocol header field generation across TCP/IP stacks to find global-state leaks (focused on ICMP and UDP, also TCP)"}
+{"component_id":"co_f5e1ac0505feceeb96717709","probe_id":"q_687294e4e647","state":"omitted","text":"server de-NATting using the leaks"}
+{"component_id":"co_339112577cabc0c24e3e38d0","probe_id":"q_6b4c176a460d","state":"omitted","text":"joint use of pre-trained language model text encoding with pre-trained RGCN social relation encoding for detection"}
+{"component_id":"co_dfc2e331ee0e506420147688","probe_id":"q_6b4c176a460d","state":"kept","text":"inductive social relation graph built only from comment-reply pairs, capturing global discussion history and author relations"}
+{"component_id":"co_120c34489f6bba095820274a","probe_id":"q_6bd76ef1fb6e","state":"kept","text":"learned convolutional sparse coding with a learned kernel dictionary capturing recurrent morphological patterns"}
+{"component_id":"co_52b899a5f25bcbdbe65d6311","probe_id":"q_6bd76ef1fb6e","state":"omitted","text":"denoising training scheme using a pulse dataset and a synthetic motion artifact model"}
+{"component_id":"co_e8ac57dfa756de3883cd2b16","probe_id":"q_6bd76ef1fb6e","state":"omitted","text":"algorithm unfolding to embed PPG structure prior into a deep neural network"}
+{"component_id":"co_179d093f161b0dafbdcb9bc9","probe_id":"q_6e4d356e5f8d","state":"omitted","text":"attention-based word selection"}
+{"component_id":"co_8be27bc082101bf322cadc4b","probe_id":"q_6e4d356e5f8d","state":"kept","text":"context-aware embedding-based word replacement"}
+{"component_id":"co_c2c836049198db1d59f34a81","probe_id":"q_6e4d356e5f8d","state":"omitted","text":"greedy word selection"}
+{"component_id":"co_c51a8157072b53b01cfc8024","probe_id":"q_6e519cf7b203","state":"kept","text":"dynamic knowledge construction from teacher training trajectories (easy-to-hard ranking knowledge matched to student state)"}
+{"component_id":"co_deebbce7802232725c02ed99","probe_id":"q_6e519cf7b203","state":"omitted","text":"adaptive knowledge transfer of progressively finer-grained ranking information"}
+{"component_id":"co_b023fdcafed90d0e979086b0","probe_id":"q_6f8e8af1d532","state":"omitted","text":"empirical procedures relating ad energy to ad-tuning tendency"}
+{"component_id":"co_c74a46fb9d7982f792fe055a","probe_id":"q_6f8e8af1d532","state":"kept","text":"algorithmic framework measuring ad energy from video"}
+{"component_id":"co_46726e67a598bade1a1e1658","probe_id":"q_707736746074","state":"omitted","text":"local distortion extractor"}
+{"component_id":"co_77dbf229fc78fd54f34d55d9","probe_id":"q_707736746074","state":"omitted","text":"pretrained CNN for multi-scale feature extraction"}
+{"component_id":"co_d8253f8c397335f8bc169a16","probe_id":"q_707736746074","state":"kept","text":"local distortion injector that feeds local distortion features into the ViT"}
+{"component_id":"co_e9a1bf195e3ca3313140badc","probe_id":"q_707736746074","state":"omitted","text":"training only the extractor and injector with the frozen foundation model"}
+{"component_id":"co_2a847374f23ead8925bd923f","probe_id":"q_708eccfcdf84","state":"kept","text":"classical image analysis-based machine learning classifier using an ensemble boosted tree model"}
+{"component_id":"co_a6d938699022f96061eadbee","probe_id":"q_708eccfcdf84","state":"omitted","text":"random division of training data into balanced class-equalized subsets"}
+{"component_id":"co_d634bd6eeb49258380393c43","probe_id":"q_708eccfcdf84","state":"omitted","text":"deep learning convolutional neural network classifier"}
+{"component_id":"co_8e67ed52661b7d4152babe2e","probe_id":"q_70cb8be33bf3","state":"omitted","text":"Separate customer satisfaction and dissatisfaction measures"}
+{"component_id":"co_a05fa62ca22911fc51aaf3df","probe_id":"q_70cb8be33bf3","state":"kept","text":"Mediation model with short interest mediating the effect of customer metrics on abnormal returns"}
+{"component_id":"co_5003932d34904cc57b7a722f","probe_id":"q_7314e596c8f2","state":"omitted","text":"black-box global weight optimization (Cross Entropy Method and Bayesian Optimization)"}
+{"component_id":"co_a0f3f90ea9f2f99b26f16382","probe_id":"q_7314e596c8f2","state":"kept","text":"policy gradient-based personalized channel merging"}
+{"component_id":"co_31b88bdf2182bf39c9871199","probe_id":"q_737e8ebbbb08","state":"omitted","text":"use of PropBank argument descriptions and VerbNet state predicates to add shallow semantic content"}
+{"component_id":"co_3dcd2fe52cdbf688a0fe14e1","probe_id":"q_737e8ebbbb08","state":"kept","text":"back-translation applied to the output of the rule-based question generator to improve fluency and grammaticality"}
+{"component_id":"co_8e2b2baefc81b004c65740c3","probe_id":"q_737e8ebbbb08","state":"omitted","text":"transparent syntactic rules using universal dependencies, shallow semantic parsing, lexical resources, and custom rules that convert declarative sentences into question-answer pairs"}
+{"component_id":"co_1e44be6cbf0e6b4a7b2fc06e","probe_id":"q_7452e3472d66","state":"omitted","text":"Supervised training with real channels via the denoiser-by-denoiser approach"}
+{"component_id":"co_42dd7a06f25c6d0b859c8d77","probe_id":"q_7452e3472d66","state":"omitted","text":"Model-driven learned denoising-based generalized expectation consistent signal recovery network"}
+{"component_id":"co_c62426514f57c66be53fc6f7","probe_id":"q_7452e3472d66","state":"kept","text":"Unsupervised training with a Stein's unbiased risk estimator-based loss using only pilot-symbol measurements"}
+{"component_id":"co_6ee6068f8adba3a3a68b7aee","probe_id":"q_749a85e9ff83","state":"omitted","text":"dense and sparse sampling strategy"}
+{"component_id":"co_be212e5666f9f4bd1092b861","probe_id":"q_749a85e9ff83","state":"kept","text":"adaptive batch-size adjustment based on configuration-space dimension and hyperellipsoid hypervolume"}
+{"component_id":"co_07f89b5a1cbcaa7668df86d7","probe_id":"q_749e04c69d6f","state":"omitted","text":"multilingual multi-figurative language modelling task formulation"}
+{"component_id":"co_d8d5589918ee0c70ca30e73d","probe_id":"q_749e04c69d6f","state":"omitted","text":"benchmark for sentence-level figurative language detection covering three figures of speech and seven languages"}
+{"component_id":"co_fa05865136dfa2dff665178e","probe_id":"q_749e04c69d6f","state":"kept","text":"template-based prompt learning framework that unifies interrelated detection tasks across figures of speech and languages without task- or language-specific modules"}
+{"component_id":"co_3cd16b8e8a656d886edcb99c","probe_id":"q_75418c31aeca","state":"omitted","text":"longitudinal data format for predicting future values of 15 biochemical tests and identifying high-risk individuals"}
+{"component_id":"co_7da69052d4d331b6e3cff6bd","probe_id":"q_75418c31aeca","state":"kept","text":"EHR data-preparation approach (manipulation and standardization of biochemical test data)"}
+{"component_id":"co_3d7bf0791b021071f2e97305","probe_id":"q_769b6aa0deee","state":"kept","text":"web-based tool for detecting and fixing unclear writing"}
+{"component_id":"co_4be4fff6b71be155284c6595","probe_id":"q_769b6aa0deee","state":"omitted","text":"tutorial for recognizing and repairing unclear writing"}
+{"component_id":"co_b69f5762892d8783e52f592b","probe_id":"q_769b6aa0deee","state":"omitted","text":"text analysis of published articles"}
+{"component_id":"co_d0de525e58ab897010c19205","probe_id":"q_769b6aa0deee","state":"omitted","text":"curse-of-knowledge experiments"}
+{"component_id":"co_14aec8ccd88a82109f24eee8","probe_id":"q_7795bc7d2f1b","state":"kept","text":"knowledge-enhanced response generation framework that retrieves actual case knowledge from a mental health knowledge graph for mixed-initiative responses"}
+{"component_id":"co_7e13f4ec610c54f9798e1110","probe_id":"q_7795bc7d2f1b","state":"omitted","text":"utterance schema dividing turns by speaker role and initiative type"}
+{"component_id":"co_fda97f893f8154f2a8ad7cd9","probe_id":"q_7795bc7d2f1b","state":"omitted","text":"four emotional support metrics for mixed-initiative interactions"}
+{"component_id":"co_1e5e8ebadb3427c69ebf4f66","probe_id":"q_788b599fd9b2","state":"kept","text":"robot-supported multi-modal (RGB, depth, polarisation) data acquisition and annotation process with sub-millimeter accuracy, no motion blur, and camera synchronisation"}
+{"component_id":"co_f6a2f2f7c85f8fb66dc1a24c","probe_id":"q_788b599fd9b2","state":"omitted","text":"collection of 60 high-quality 3D models of household objects across 8 categories"}
+{"component_id":"co_6542ad2565a06100a1474b95","probe_id":"q_79134a0de348","state":"omitted","text":"Odds ratio estimation with generalized estimating equations adjusted for maternal age"}
+{"component_id":"co_67eafb4678e881c96c678441","probe_id":"q_79134a0de348","state":"omitted","text":"Mutual adjustment across diseases"}
+{"component_id":"co_d4366ebdab600857981ceb4e","probe_id":"q_79134a0de348","state":"kept","text":"Exposure definition: chronic diseases grouped into broad illness categories via diagnostic codes from primary care and patient records, requiring diagnosis before the pregnancy"}
+{"component_id":"co_da279dccd060ce20aa4e0ed6","probe_id":"q_79134a0de348","state":"omitted","text":"Linking multiple national health registries to identify pregnancies"}
+{"component_id":"co_20629598effc1c52160144ec","probe_id":"q_791f38d81451","state":"omitted","text":"moderators drawn from the sensations–familiarity framework"}
+{"component_id":"co_3471d1401b78990d2185ffe9","probe_id":"q_791f38d81451","state":"kept","text":"method decomposing entrant impact into direct cannibalization path and indirect halo path via platform adoption, with comparison of which dominates"}
+{"component_id":"co_7516d123241bfc3d478ed2c5","probe_id":"q_792395a2a210","state":"omitted","text":"finalization fairness algorithm for differing shard consensus speeds yielding a global order"}
+{"component_id":"co_f2c9190114b2c00bda18cf0b","probe_id":"q_792395a2a210","state":"kept","text":"ordering phase between transaction processing and execution"}
+{"component_id":"co_660691934de1564267fc1b10","probe_id":"q_7a9320bafa54","state":"kept","text":"metasurface-based holographic antenna with densely packed, low-power tunable metamaterial elements enabling holographic beamforming over a quasi-continuous aperture"}
+{"component_id":"co_6bc15f20449e868230da0786","probe_id":"q_7a9320bafa54","state":"omitted","text":"holographic beamforming optimization algorithm for beampattern gain maximization based on hardware design and full-wave analyses"}
+{"component_id":"co_b876e124d28dac2cafe8f805","probe_id":"q_7a9320bafa54","state":"omitted","text":"prototype implementation and communication platform for feasibility demonstration"}
+{"component_id":"co_0a1c536ff0c4ae2a978f511e","probe_id":"q_7bf2df2eb47c","state":"omitted","text":"CellPhoneDB ligand-receptor interaction analysis between MuSCs and other cells"}
+{"component_id":"co_6db3d6e8f2fa4507e7ebb153","probe_id":"q_7bf2df2eb47c","state":"omitted","text":"EGR1-ATF3 signaling identification as regulator"}
+{"component_id":"co_8cedabe28ce9966e4bf44544","probe_id":"q_7bf2df2eb47c","state":"kept","text":"Differentiation trajectory reconstruction using pseudo-time, CytoTRACE and RNA velocity, with stemness comparison of the EGR1+ MuSC subset"}
+{"component_id":"co_d049e0baab089af5293e5ba9","probe_id":"q_7bf2df2eb47c","state":"omitted","text":"scRNA-seq cell clustering and cell-type annotation"}
+{"component_id":"co_e03dbcee847569f79fcef390","probe_id":"q_7bf2df2eb47c","state":"omitted","text":"Identification of EGR1+ MuSC activated subset and its change across degeneration"}
+{"component_id":"co_123f2f3e982c3d58b27cfd38","probe_id":"q_7c87001103c1","state":"kept","text":"adaptive key-frame extractor at transmitter and interpolator at receiver"}
+{"component_id":"co_3f3524be69caf85542b16f14","probe_id":"q_7c87001103c1","state":"omitted","text":"semantic vector quantization encoder and decoder with indexing and spatial normalization modules"}
+{"component_id":"co_6f04c62eac129afb9724f6ed","probe_id":"q_7c87001103c1","state":"omitted","text":"adjustable index selection and recovery modules for flexible compression ratio"}
+{"component_id":"co_007a88700909a1c3f5602ff6","probe_id":"q_7d868d5225f4","state":"omitted","text":"short hardware-fingerprint token added to the existing payload"}
+{"component_id":"co_71884f4b797a56b9c8cff83e","probe_id":"q_7d868d5225f4","state":"omitted","text":"mixing valid fingerprints with poisoning data against machine learning attacks"}
+{"component_id":"co_e6d8ca78612b4fa24dd74972","probe_id":"q_7d868d5225f4","state":"kept","text":"message mapping that ties the fingerprint token to each request's content"}
+{"component_id":"co_02d08cf80f28a863e0e5ac44","probe_id":"q_82916d4cb30b","state":"kept","text":"framework for deducing personalized ontologies of indoor environments, with a personalization schema for tuning the robot's ontological understanding"}
+{"component_id":"co_4ed105e8fc05190112058f57","probe_id":"q_82916d4cb30b","state":"omitted","text":"adaptive inferencing strategy with dynamic belief updates for multi-object search"}
+{"component_id":"co_2a2e6dfea33bcc9a554783a6","probe_id":"q_82af2204c9b6","state":"omitted","text":"Conceptualization of sociopolitical activism as distinct from social responsibility"}
+{"component_id":"co_9142d4ff7573f32562c54ccb","probe_id":"q_82af2204c9b6","state":"kept","text":"Moderators: deviation of the stance from key stakeholders' values and from brand image"}
+{"component_id":"co_bfc4b4c440bc0583b3284134","probe_id":"q_82af2204c9b6","state":"omitted","text":"Moderators: characteristics of resource implementation"}
+{"component_id":"co_d3ea03f091046cb18c2398a9","probe_id":"q_82af2204c9b6","state":"omitted","text":"Signaling and screening theoretical lens"}
+{"component_id":"co_d9605a0541e20a67605780a2","probe_id":"q_82af2204c9b6","state":"omitted","text":"Investor interpretation as resource allocation toward risky non-profit activity"}
+{"component_id":"co_17e3e8d0baea4051acaaad83","probe_id":"q_833db20a3d13","state":"omitted","text":"sufficient conditions as selection principles for the degree"}
+{"component_id":"co_8afccca6b8c4196fd6832c80","probe_id":"q_833db20a3d13","state":"kept","text":"power series expansion of the Gaussian quadratic-form probability using current estimates and control candidates, with finite-term truncation for tractability"}
+{"component_id":"co_cfd1d03970b1f4fa2579338c","probe_id":"q_833db20a3d13","state":"omitted","text":"adaptive selection of summation degree to bound truncation error"}
+{"component_id":"co_0f4cdca217c5c4758a2ebea3","probe_id":"q_84840c742b28","state":"omitted","text":"deferral of the initial decision when a malfunction is less severe"}
+{"component_id":"co_7a79aec31db4139bb4bf4e63","probe_id":"q_84840c742b28","state":"kept","text":"devaluation of later corrective-action opportunities relative to previously forgone ones"}
+{"component_id":"co_1f9529ee92cbb054ba71443b","probe_id":"q_862a70924318","state":"omitted","text":"Follow-up of women to the second-dose appointment with recording of contraception, pregnancy incidence and serious adverse events"}
+{"component_id":"co_a3772a80615f334dc89becfb","probe_id":"q_862a70924318","state":"kept","text":"Nurse-delivered counseling on avoiding pregnancy until the second dose, with contraception offered"}
+{"component_id":"co_a20c667624a1bbf5f254bd88","probe_id":"q_8669c6d765a2","state":"kept","text":"pair-level latent variable capturing shared topic between query and response"}
+{"component_id":"co_ea7d35d72f56bbc003cc2d69","probe_id":"q_8669c6d765a2","state":"omitted","text":"utterance-level latent variables for content differences"}
+{"component_id":"co_f43223ccce2995175c6c3dbd","probe_id":"q_8669c6d765a2","state":"omitted","text":"discourse-level latent variable for global background"}
+{"component_id":"co_2e245cb7b50e978d089fee19","probe_id":"q_86b3ce8b2a7c","state":"omitted","text":"machine learning/AI analysis of the multimodal data"}
+{"component_id":"co_f92284a67840812a40301895","probe_id":"q_86b3ce8b2a7c","state":"kept","text":"GDPR-compliant multimodal data collection and processing framework across nine European sites"}
+{"component_id":"co_7e11704fe6f6285e628e7694","probe_id":"q_8734aa9e00ef","state":"kept","text":"biologically informed architecture combining radiomic inputs, clinical priors, and graph-based neural dynamics"}
+{"component_id":"co_b7760bce9def0260b9ffaca8","probe_id":"q_8734aa9e00ef","state":"omitted","text":"symbolic alignment strategy for clinical interpretability and cognitive coherence"}
+{"component_id":"co_1832ff59b00a5be6f697e90a","probe_id":"q_87c1b2f6f674","state":"omitted","text":"improved neural model architecture with better context modeling"}
+{"component_id":"co_75cd58b059800fd9af1cb10d","probe_id":"q_87c1b2f6f674","state":"kept","text":"formalized structural constraints based on post-dominance relations, applied to restrict the disassembly solution space"}
+{"component_id":"co_89f1f7e6b6a217ad271be405","probe_id":"q_87c1b2f6f674","state":"omitted","text":"dedicated post-processing algorithm for global structural integrity"}
+{"component_id":"co_58af934f9aa93b112e1f83a1","probe_id":"q_88b1316063dd","state":"omitted","text":"sentence-definition embedding similarity between target word and candidates"}
+{"component_id":"co_cb2f19ca79f4adfbf66307b7","probe_id":"q_88b1316063dd","state":"kept","text":"mix-up embedding strategy: linear interpolation of target input embedding with average embedding of probable synonyms"}
+{"component_id":"co_f233fe7905ce879d19822dbe","probe_id":"q_88b1316063dd","state":"omitted","text":"fine-tuned sentence similarity model measuring effect of each substitution on sentence semantics"}
+{"component_id":"co_39532fa85669a3a94f4ccafb","probe_id":"q_8921aafeb422","state":"kept","text":"controller choosing real versus simulated experiences at each training step"}
+{"component_id":"co_c2f0a9994b788cccf4d73761","probe_id":"q_8921aafeb422","state":"omitted","text":"Poisson-based global scheduler allocating budget across training stages"}
+{"component_id":"co_cb5238a436c59a8fd9404518","probe_id":"q_8921aafeb422","state":"omitted","text":"user goal sampling module generating effective experiences"}
+{"component_id":"co_8daf963d5fb6be572d73483d","probe_id":"q_894988686f9b","state":"omitted","text":"energy-based semi-analytical analysis with constrained exploration of the energy landscape"}
+{"component_id":"co_91865fd5a9553ab0bf64449a","probe_id":"q_894988686f9b","state":"kept","text":"kinematics-based stacking concepts exploiting snap-through motion for bistable hinges"}
+{"component_id":"co_0f6ea7b4e724aac209bd6831","probe_id":"q_8a6714538f1f","state":"omitted","text":"Synthetic control estimation of sales effects using territory data and syndicated market data"}
+{"component_id":"co_1c8ae87bbd2f2649e03a7842","probe_id":"q_8a6714538f1f","state":"omitted","text":"Gross profit impact comparison of the two pay schemes"}
+{"component_id":"co_95652893d521babdf9dde013","probe_id":"q_8a6714538f1f","state":"omitted","text":"Moderation analysis by number of salespeople in a territory"}
+{"component_id":"co_cd25130091264a3834ca290d","probe_id":"q_8a6714538f1f","state":"kept","text":"Multi-stage add-then-remove field intervention that introduces activity-based pay for salespeople and supervisors, removes it from salespeople, then removes it from supervisors"}
+{"component_id":"co_e28eac6b24c7b0951427e176","probe_id":"q_8a6714538f1f","state":"omitted","text":"Analysis of activity effects and supervisor behavior control"}
+{"component_id":"co_50719c11825f3a856e0ebe4b","probe_id":"q_8ac914941850","state":"omitted","text":"shared quantization and modulation codebooks"}
+{"component_id":"co_5d3f2439db6168758f419635","probe_id":"q_8ac914941850","state":"omitted","text":"vector quantization to reduce uplink overhead"}
+{"component_id":"co_6e53c7cf7e9a3828faa00d09","probe_id":"q_8ac914941850","state":"omitted","text":"unsourced massive access protocol as the transmission basis"}
+{"component_id":"co_cf8ae14ec478160a3a9b0acf","probe_id":"q_8ac914941850","state":"kept","text":"approximate message passing receiver that estimates per-codeword device counts to compute the aggregate"}
+{"component_id":"co_861fb1e72f1ec83075680f0d","probe_id":"q_8ada271951a0","state":"kept","text":"cross-document question-answering pre-training objective (question generation from a salient sentence, answering by consulting other related documents)"}
+{"component_id":"co_fc91642304a22d7b8b9f9adc","probe_id":"q_8ada271951a0","state":"omitted","text":"sentence recovery objective (reconstructing the source sentence of the question using cross-document information)"}
+{"component_id":"co_0753dcb013d877e6df577464","probe_id":"q_8b172aaf2af5","state":"omitted","text":"context-aware word-level utterance-slot similarity features combined with tags for slot-specific predictions"}
+{"component_id":"co_45ef6484b739d4d40915c46a","probe_id":"q_8b172aaf2af5","state":"kept","text":"domain-independent context-aware word representations from part-of-speech tags, named entity cues, and pre-trained contextual embeddings"}
+{"component_id":"co_5f0cc66d894e5d4557061416","probe_id":"q_8b172aaf2af5","state":"omitted","text":"fine-tuning representations to produce slot-independent word tags"}
+{"component_id":"co_19ec03a11c68e77eaed02dc5","probe_id":"q_8b61988cffb9","state":"kept","text":"certification of dataset learnability via parametric smoothing"}
+{"component_id":"co_4169b0e451735303e74ddb20","probe_id":"q_8b61988cffb9","state":"omitted","text":"tighter certified learnability bound"}
+{"component_id":"co_e94c597c1a97f2ec2cde2749","probe_id":"q_8b61988cffb9","state":"omitted","text":"design of provably unlearnable examples with reduced learnability"}
+{"component_id":"co_082f995fd9dd11feb0202ba8","probe_id":"q_8b6d04a89db4","state":"omitted","text":"Soft Grassmannian demodulator"}
+{"component_id":"co_0e520a26cddabdf8ff093605","probe_id":"q_8b6d04a89db4","state":"omitted","text":"Iterative Bayesian receiver with feedback"}
+{"component_id":"co_499bc907c73d259f78dd6bb2","probe_id":"q_8b6d04a89db4","state":"kept","text":"Grassmannian modulation-aided Bayesian tensor decomposition under variational Bayesian learning, producing soft information without knowing the number of active devices"}
+{"component_id":"co_84ebc749a1fb7f681ca370ec","probe_id":"q_8b6d04a89db4","state":"omitted","text":"Polar-coded tensor-based unsourced random access scheme"}
+{"component_id":"co_062b9d870e171d7719fe9e7e","probe_id":"q_8cd1c38e8252","state":"omitted","text":"Estimation of selection bias in subsequent stages"}
+{"component_id":"co_06f97e1cca0581b1f2fc4ffe","probe_id":"q_8cd1c38e8252","state":"omitted","text":"Ranking model learned to comply with downstream selection bias (unified algorithmic framework)"}
+{"component_id":"co_5af88a77fe6a5a5050ac7379","probe_id":"q_8cd1c38e8252","state":"kept","text":"Generalized probability ranking principle accounting for per-stage selection bias and user interest"}
+{"component_id":"co_19a3802d996a0c9e3b719db6","probe_id":"q_8dd18667165c","state":"kept","text":"Design of artificial languages mimicking natural-language structural properties (including nesting dependency structure)"}
+{"component_id":"co_a458f94421c740c24753f72f","probe_id":"q_8dd18667165c","state":"omitted","text":"Pretraining encoders on artificial-language data for transfer to natural-language downstream tasks"}
+{"component_id":"co_259769dd23c5b580fc0be425","probe_id":"q_8e0f1644488f","state":"omitted","text":"Reusable measurement methodology for quantifying robustness/privacy versus utility trade-offs"}
+{"component_id":"co_8ef9f31399b65d4fad0e2c74","probe_id":"q_8e0f1644488f","state":"kept","text":"Local differential privacy applied to participants' model updates in federated learning"}
+{"component_id":"co_c022c61f3a8343012793570d","probe_id":"q_8e0f1644488f","state":"omitted","text":"Central differential privacy applied in federated learning"}
+{"component_id":"co_0d03d7bad2e6b0d3ba6c44fb","probe_id":"q_8ee2752056c4","state":"omitted","text":"modification disclaimers / reminders of artificial modification to mitigate the bias"}
+{"component_id":"co_47cfb7126c92a99bc100f196","probe_id":"q_8ee2752056c4","state":"kept","text":"classical aesthetic food styling (order, symmetry, balance)"}
+{"component_id":"co_9f29626f3a441725e02ed67a","probe_id":"q_8ee2752056c4","state":"omitted","text":"naturalness mediation process"}
+{"component_id":"co_4b939041edf42fe25b1f62fe","probe_id":"q_8f280d917f17","state":"omitted","text":"pivotal-tuning watermarking of pre-trained generators without training data"}
+{"component_id":"co_63be61ac4ef7dd0eebc771a0","probe_id":"q_8f280d917f17","state":"kept","text":"adaptive white-box attack that removes the watermark using a few non-watermarked images"}
+{"component_id":"co_b29f32f133477e17619f80e9","probe_id":"q_8f280d917f17","state":"omitted","text":"game-based definitions of robustness and undetectability"}
+{"component_id":"co_026fb50c118a606a1f17b7ae","probe_id":"q_903bc577a6cc","state":"kept","text":"classifier operating on a set of 2D constellation points instead of an image"}
+{"component_id":"co_935f96f433ed42b8921c2e6e","probe_id":"q_903bc577a6cc","state":"omitted","text":"noise-curriculum pretraining"}
+{"component_id":"co_bbb17d87653f45c8a533acab","probe_id":"q_903bc577a6cc","state":"omitted","text":"equalizer for multipath fading channels"}
+{"component_id":"co_f375db289f99b005b4faed12","probe_id":"q_903bc577a6cc","state":"omitted","text":"three-phase training procedure"}
+{"component_id":"co_5ad7194383c57a54208504a8","probe_id":"q_90665d957ecc","state":"kept","text":"cross-model integration strategies from token probability level to latent space level"}
+{"component_id":"co_99635ab073cd05ef60f42c79","probe_id":"q_90665d957ecc","state":"omitted","text":"user interface, remote webpage access, and RESTful API for building demos"}
+{"component_id":"co_c838f7b3ddb3a47be110ad45","probe_id":"q_90665d957ecc","state":"omitted","text":"on-the-fly external knowledge retrieval module over web passages or document collections"}
+{"component_id":"co_dd3c04c63e6e7f655831f419","probe_id":"q_90665d957ecc","state":"omitted","text":"adaptation of earlier algorithms for constrained generation"}
+{"component_id":"co_e026696e285981b45079f45f","probe_id":"q_90665d957ecc","state":"omitted","text":"unified shared codebase of existing text generation algorithms"}
+{"component_id":"co_79afc2956e1586f9a580a021","probe_id":"q_90793f175a59","state":"omitted","text":"demand estimation and design recommendations from the experiment"}
+{"component_id":"co_dea407864ec3672f08266677","probe_id":"q_90793f175a59","state":"kept","text":"analytical model of how sample quality and other design parameters affect profit"}
+{"component_id":"co_f51836322fa1b8df228b6452","probe_id":"q_90793f175a59","state":"omitted","text":"field experiment varying sample design parameters at an online book publisher"}
+{"component_id":"co_013101eeee0b1edcd58b735b","probe_id":"q_909f2a7310a9","state":"omitted","text":"restricted dynamic oracle for simplified training"}
+{"component_id":"co_8b15cd3681e2689d675a40bd","probe_id":"q_909f2a7310a9","state":"kept","text":"delay token added to the target vocabulary within a single model"}
+{"component_id":"co_249383438d604cf78e48d21c","probe_id":"q_928d9567a5c5","state":"omitted","text":"muscle model imitating nonlinear viscosity of human muscles"}
+{"component_id":"co_cfe4abca22253e67366230d7","probe_id":"q_928d9567a5c5","state":"omitted","text":"joint viscosity control via adjusting muscle internal forces without directly affecting stiffness control"}
+{"component_id":"co_d09e7baeef3122f156373ae5","probe_id":"q_928d9567a5c5","state":"kept","text":"end-point stiffness control in muscle space for a joint- and muscle-redundant system"}
+{"component_id":"co_4c65daa8ff36b191bf89a5ee","probe_id":"q_93551d9fc797","state":"omitted","text":"conceptualization/definition of collaborative market driving as a collective strategy"}
+{"component_id":"co_b38356b958157adb10b4d2c9","probe_id":"q_93551d9fc797","state":"kept","text":"triggers that lead peer firms to mobilize for collective action and coalesce with other market actors"}
+{"component_id":"co_eb569417edfa265e5db7b2fa","probe_id":"q_93551d9fc797","state":"omitted","text":"mechanism converting collective resources into market-driving power"}
+{"component_id":"co_5359429b893c80b48d748340","probe_id":"q_9390d2418248","state":"kept","text":"head-modifier template-based generation method"}
+{"component_id":"co_85a062855b0af27f5b0e90bd","probe_id":"q_9390d2418248","state":"omitted","text":"two new automatic evaluation metrics"}
+{"component_id":"co_bf2d353e52d26dc652291a8f","probe_id":"q_9390d2418248","state":"omitted","text":"new dataset for type description generation"}
+{"component_id":"co_57af773828c09d8124ef8375","probe_id":"q_93d239f0fd41","state":"omitted","text":"disturbance detection by comparing time of first strain threshold crossing"}
+{"component_id":"co_696b963c560aa73fa0fbc26a","probe_id":"q_93d239f0fd41","state":"omitted","text":"disturbance detection by change in sensor on-time per flap cycle"}
+{"component_id":"co_90f1d5c100dbd7cd7b12f501","probe_id":"q_93d239f0fd41","state":"kept","text":"bio-inspired microscale digital strain sensor with threshold-triggered logic state change, 3D printed on Mylar wing via two-photon polymerization, thresholds set by design parameters"}
+{"component_id":"co_a7c58b484cc44d5aa0bf6ee0","probe_id":"q_943400defcff","state":"omitted","text":"net charge transfer and doping analysis"}
+{"component_id":"co_ac10cec738af7eaacff48cde","probe_id":"q_943400defcff","state":"omitted","text":"electronic transport calculation of borophene bilayer channels with top contacts (Schottky barrier)"}
+{"component_id":"co_c1b502b2287a9d41940a28a4","probe_id":"q_943400defcff","state":"omitted","text":"theoretical study of energetic, structural and electronic properties of the interface (layer-resolved metallization and hybridization)"}
+{"component_id":"co_fd0a556e02a0e1d05cebd5c0","probe_id":"q_943400defcff","state":"kept","text":"simulated X-ray photoelectron spectra of the borophene bilayer/metal interface (B-1s core level)"}
+{"component_id":"co_678048a898af18b899a0b47e","probe_id":"q_94c920d67156","state":"omitted","text":"large-scale synthesized table dataset"}
+{"component_id":"co_6dc13d082978c1e7b13214b5","probe_id":"q_94c920d67156","state":"omitted","text":"local text extraction and global cell-relationship modeling in the model"}
+{"component_id":"co_8e1eb1a499c81d9f29b33abf","probe_id":"q_94c920d67156","state":"omitted","text":"generalist tabular multimodal model"}
+{"component_id":"co_f3c01a3dcce9291fcda88729","probe_id":"q_94c920d67156","state":"kept","text":"decoupled synthesis framework: rendering table images from HTML/LaTeX/Markdown code and generating Q&A pairs from the code with an LLM"}
+{"component_id":"co_157fb09991fa388da3024c4d","probe_id":"q_96822c9fee6d","state":"omitted","text":"prediction of grid cell-specific associations using gridded meta-predictors"}
+{"component_id":"co_16ad0d1bd201a334c5d029e7","probe_id":"q_96822c9fee6d","state":"omitted","text":"calculation of excess deaths per grid cell and aggregation"}
+{"component_id":"co_347d8f4a05dfacae5c673c5d","probe_id":"q_96822c9fee6d","state":"omitted","text":"first-stage estimation of location-specific heatwave-mortality association"}
+{"component_id":"co_cd6af1336a3b2c251c003f91","probe_id":"q_96822c9fee6d","state":"omitted","text":"multivariate meta-regression of associations on five meta-predictors"}
+{"component_id":"co_e23feda3c4dfe6a302f05146","probe_id":"q_96822c9fee6d","state":"kept","text":"location-specific heatwave definition (95th percentile threshold of year-round temperature, duration of at least two days)"}
+{"component_id":"co_0e6c07816167a95b9b1870b1","probe_id":"q_97b03f7da97a","state":"omitted","text":"3D mirror plane dataset with mirror instance masks and planes built from three RGBD datasets"}
+{"component_id":"co_6981ecbfbf66e55d6ff6cb00","probe_id":"q_97b03f7da97a","state":"kept","text":"plane-estimation-based depth refinement module (3D mirror plane from RGB and surrounding depth, then direct regression of mirror depth)"}
+{"component_id":"co_0dc807603a0347fde3004a71","probe_id":"q_97b63b1debbd","state":"omitted","text":"Feature Matching Network embedding the matching module for end-to-end joint training of extractor and matching head"}
+{"component_id":"co_8f62fc1865e097c9a761efe7","probe_id":"q_97b63b1debbd","state":"kept","text":"pooling-based reformulation of nearest-neighbor matching as a differentiable matching module"}
+{"component_id":"co_607855c93179e485bf06d4b9","probe_id":"q_99e72d939db6","state":"kept","text":"Additional loss term that equalizes output probabilities of male and female words"}
+{"component_id":"co_6c388bfa43d415f4dc9eec8f","probe_id":"q_99e72d939db6","state":"omitted","text":"Combination of data augmentation with the loss-modification approach"}
+{"component_id":"co_9740071fe97b27e46a30f94f","probe_id":"q_99efe1187f7a","state":"kept","text":"mouse and eye tracking to trace decision processes across successive questions in time preference and conjoint choice tasks"}
+{"component_id":"co_c3125e176b8e4675e9b172c1","probe_id":"q_99efe1187f7a","state":"omitted","text":"conceptual account that each extra question yields parameter information plus growing task-specific adaptation that lowers external validity"}
+{"component_id":"co_d0aa2bc9c0880f8a768f2fd1","probe_id":"q_9aecf83a5ed9","state":"omitted","text":"document nodes for extending the graph from single-document to multi-document summarization"}
+{"component_id":"co_e65078d2468f2a005482f8ba","probe_id":"q_9aecf83a5ed9","state":"kept","text":"heterogeneous graph with sentence nodes plus semantic nodes of other granularity levels acting as intermediaries between sentences"}
+{"component_id":"co_813e265e467310632e0e987f","probe_id":"q_9b3303e1ab90","state":"omitted","text":"teacher-student framework using the augmented data"}
+{"component_id":"co_bef371d5f2d6d2df4977be55","probe_id":"q_9b3303e1ab90","state":"omitted","text":"open-world zero-shot stance detection task without human-annotated targets and labels"}
+{"component_id":"co_d0a61e74872b9c6435f962f3","probe_id":"q_9b3303e1ab90","state":"kept","text":"target augmentation via keyphrase generation model extracting diversified unseen targets"}
+{"component_id":"co_4d52979460200b8fe31f84e4","probe_id":"q_9b5dd11be470","state":"omitted","text":"CoVaxLies dataset with misinformation taxonomy"}
+{"component_id":"co_4dd4e3df49ab7b4d177a6672","probe_id":"q_9b5dd11be470","state":"kept","text":"knowledge graph organizing stance towards misinformation"}
+{"component_id":"co_a2b3672ce02e77b8bbcbd699","probe_id":"q_9b5dd11be470","state":"omitted","text":"stance identification framework relying on attitude consistency and its properties"}
+{"component_id":"co_cb13b59493af441c17ee43fe","probe_id":"q_9b5dd11be470","state":"omitted","text":"neural architecture exploiting interactions among attitude consistency, stance, and microblog content"}
+{"component_id":"co_611544449db56051182a034a","probe_id":"q_9ba5ce94d4dc","state":"kept","text":"figures-of-merit computation (propagation-quality, confinement, deceleration factors)"}
+{"component_id":"co_7bf4192fb83c515cd4a67264","probe_id":"q_9ba5ce94d4dc","state":"omitted","text":"2D phonon-polariton dispersion computation"}
+{"component_id":"co_e56cadc3bd8a5132a5a2b31b","probe_id":"q_9ba5ce94d4dc","state":"omitted","text":"DFT calculations of phonon properties of tetragonal SrTiO3, KTaO3, LiNbO3 monolayers"}
+{"component_id":"co_16a9503044d7fd024f2074b6","probe_id":"q_9c6244b6cc9d","state":"kept","text":"motion vector-based mask warping from keyframes with bi-directional, multi-hop propagation"}
+{"component_id":"co_7fd234d11a43110faf63af82","probe_id":"q_9c6244b6cc9d","state":"omitted","text":"residual-based correction module for fixing wrongly propagated masks"}
+{"component_id":"co_19167eebc2b8d6c3bdfe0d6b","probe_id":"q_9f30a5ed9bc4","state":"kept","text":"stochastic subset selection formulation for the pre-auction stage using the relation between coarse and refined quality metrics"}
+{"component_id":"co_68d69a4050627892a70b3cc3","probe_id":"q_9f30a5ed9bc4","state":"omitted","text":"general second price auction in the second stage"}
+{"component_id":"co_7f1b50fd25bce5c7a4923c31","probe_id":"q_9f30a5ed9bc4","state":"omitted","text":"Pre-Auction Score approximation for the NP-hard subset selection"}
+{"component_id":"co_177eb4ef8e0617523a59997b","probe_id":"q_9f53d684c12d","state":"kept","text":"taxonomy of situational constraints, iteratively refined"}
+{"component_id":"co_263ec8bad9e99a9844cc13ea","probe_id":"q_9f53d684c12d","state":"omitted","text":"combining constraints into multivalent sociocultural frames for norms (non-monotonic)"}
+{"component_id":"co_65b74876efa95e5bcd7fe507","probe_id":"q_9f53d684c12d","state":"omitted","text":"knowledge bank of situational norms"}
+{"component_id":"co_78e23e4f7b206d97a880e4df","probe_id":"q_9ffa4e7a38ec","state":"omitted","text":"NOMA clustering of communication users (scenario 2)"}
+{"component_id":"co_a3fb159a0e878c39e4043110","probe_id":"q_9ffa4e7a38ec","state":"omitted","text":"Alternating optimization of BF, SIC options and power allocation (scenario 2)"}
+{"component_id":"co_d0bf2153368e428d4fcc8893","probe_id":"q_9ffa4e7a38ec","state":"omitted","text":"HNOMA-ISAC framework adaptively managing S2C interference via SIC"}
+{"component_id":"co_f77394d6c17258f1ea07b28f","probe_id":"q_9ffa4e7a38ec","state":"kept","text":"Insight-guided SIC option determination with SDR-based beamforming for the scenario where users do not exceed transmit antennas"}
+{"component_id":"co_2f43925ef6f5ee4111a51575","probe_id":"q_a086554202ca","state":"omitted","text":"pure transformer-based architecture for cross-view geo-localization without polar transform"}
+{"component_id":"co_6671d194689fa09caf224658","probe_id":"q_a086554202ca","state":"kept","text":"reallocating saved computation to higher resolution for informative patches (attend and zoom-in)"}
+{"component_id":"co_d606adc40c0b5ba95b5bff28","probe_id":"q_a086554202ca","state":"kept","text":"attention-guided non-uniform cropping that removes uninformative patches"}
+{"component_id":"co_43faae9adeeca34c0df31d4a","probe_id":"q_a151cc4a1c24","state":"omitted","text":"CRISPR/Cas9 gene editing in parental stem cells"}
+{"component_id":"co_b75b902ff6197b777e77fd26","probe_id":"q_a151cc4a1c24","state":"kept","text":"Differentiation of porcine pluripotent stem cells into macrophages as a renewable supply, with molecular and functional resemblance to primary macrophages"}
+{"component_id":"co_f2e4db82ffd9b9e942406b15","probe_id":"q_a151cc4a1c24","state":"omitted","text":"Lentiviral vector transduction for gene modification directly in macrophages"}
+{"component_id":"co_ce2b8b6b5b60583047f937d8","probe_id":"q_a2ca8807c264","state":"omitted","text":"five self-supervised objectives for mutual enhancement of network and text signals at diverse granularities"}
+{"component_id":"co_e25485dd9e2d9486a4a265bd","probe_id":"q_a2ca8807c264","state":"kept","text":"high-frequency-component-aware contrastive learning objective"}
+{"component_id":"co_ef12abcdebdaf0ac6fc3f984","probe_id":"q_a2ca8807c264","state":"omitted","text":"unified model integrating GNNs and PLMs instead of cascaded architecture"}
+{"component_id":"co_224227c73b98514a563322e6","probe_id":"q_a5f159b43dd4","state":"omitted","text":"regularized online adaptation for sim-to-real transfer"}
+{"component_id":"co_5225fdf569510eab99ba85df","probe_id":"q_a5f159b43dd4","state":"kept","text":"advantage-blending training scheme exploiting causal dependency in the action space to avoid local minima"}
+{"component_id":"co_c83e8bca3b29c299d1a37096","probe_id":"q_a5f159b43dd4","state":"omitted","text":"low-cost legged manipulator hardware design"}
+{"component_id":"co_f06e52effec3a040634c6c86","probe_id":"q_a5f159b43dd4","state":"omitted","text":"unified whole-body reinforcement learning policy"}
+{"component_id":"co_0c04f63450e90f37cb819631","probe_id":"q_a69e78ba682e","state":"kept","text":"CNN sex classifier trained on clinical EEG"}
+{"component_id":"co_2079ae95ca8809560e94077b","probe_id":"q_a69e78ba682e","state":"omitted","text":"Artifact analysis and rejection (e.g., electrocardiac artifacts) to separate neural from non-neural sources"}
+{"component_id":"co_5182a657cf753c19f99b3421","probe_id":"q_a69e78ba682e","state":"omitted","text":"Input manipulation analyses (topography, waveform, frequency bands, shuffled time points) to identify which signal properties drive sex detection"}
+{"component_id":"co_7c5fe5b761addc88fc867fd3","probe_id":"q_a69e78ba682e","state":"omitted","text":"Extraction/visualization of male- and female-typical patterns used by the CNN"}
+{"component_id":"co_7cafadc83ce041f6b80a28af","probe_id":"q_a7e1a12c231b","state":"omitted","text":"global search combined with numerical correction to build the solver"}
+{"component_id":"co_c4377afc4a445b4635011c35","probe_id":"q_a7e1a12c231b","state":"omitted","text":"bounded-error approximation making the one dimension traversable and other parameters analytically solvable"}
+{"component_id":"co_e86a2620e9a594b5bdf817a0","probe_id":"q_a7e1a12c231b","state":"kept","text":"analytical reduction to a one-dimensional problem, with formal equivalence proof"}
+{"component_id":"co_0d4d53f46a4ed677eaa4ab61","probe_id":"q_a9a3ff177533","state":"omitted","text":"Bloch-sphere interpretation of spin-wave time evolution under tailored ac pulses"}
+{"component_id":"co_3d4172961da5a1bed86eac7f","probe_id":"q_a9a3ff177533","state":"kept","text":"alternating-current-supplied magnonic crystal with gap positioned by the resonance condition on the dispersion frequency difference and drive frequency"}
+{"component_id":"co_14fba06cf7b16ba1403dac9e","probe_id":"q_a9b37399f135","state":"omitted","text":"self-supervised learning of dialog feature representations"}
+{"component_id":"co_3f74aa8054809025410dd855","probe_id":"q_a9b37399f135","state":"kept","text":"formulating dialog evaluation as a comparison task instead of absolute rating prediction"}
+{"component_id":"co_49604d16a9189a38401e1894","probe_id":"q_a9b37399f135","state":"omitted","text":"removing confusing samples from self-reported ratings with KNN and Shapley values"}
+{"component_id":"co_9f3dbcc27323f82887d12d86","probe_id":"q_a9b37399f135","state":"omitted","text":"automatic cleaning of ratings during training"}
+{"component_id":"co_167611c929549584b0ab0a21","probe_id":"q_a9b59c2ff68f","state":"omitted","text":"Longitudinal analysis of repeated preview, feedback, and purchase behavior linked to opt-in and spending"}
+{"component_id":"co_6a880ba870daf2409f2477db","probe_id":"q_a9b59c2ff68f","state":"kept","text":"Decomposing customer participation by form and timing relative to delivered box"}
+{"component_id":"co_a35cd7d6a190b5e321a115d8","probe_id":"q_a9fbdd9e40f1","state":"kept","text":"trigger inputs mapped to a predefined output representation instead of a target label"}
+{"component_id":"co_b806b342584c2373dbe8b343","probe_id":"q_a9fbdd9e40f1","state":"omitted","text":"two new metrics for backdoor effectiveness and stealthiness"}
+{"component_id":"co_5a0f1c92567eb7e87f56f13e","probe_id":"q_ab0bebfa9f21","state":"omitted","text":"MDP-based analysis of the MEV value threshold that incentivizes miners to fork"}
+{"component_id":"co_b2c59a86d5c45095078a7147","probe_id":"q_ab0bebfa9f21","state":"kept","text":"logical DeFi protocol models fed to a theorem prover (SMT) to find complex profitable transactions"}
+{"component_id":"co_f8f40e06f5469b5a98e4d9e1","probe_id":"q_ab0bebfa9f21","state":"omitted","text":"Bellman-Ford-Moore based cycle detection for arbitrage"}
+{"component_id":"co_753fe0fcf2dd2f5958c8fcee","probe_id":"q_ab128796cc15","state":"kept","text":"Symbiont-produced antibacterials that differentially suppress other microbes and bias competition toward antibiotic producers"}
+{"component_id":"co_fe5f953b9a05a192af4c00cc","probe_id":"q_ab128796cc15","state":"omitted","text":"Ant-supplied public resources that sustain diverse cuticular microbes and foment competition"}
+{"component_id":"co_0d61d05f594122529ed4917a","probe_id":"q_ab6ebd71ad07","state":"omitted","text":"One-shot diffusion-based structure-preserving stylization method"}
+{"component_id":"co_39df9015eabed9c6062fc410","probe_id":"q_ab6ebd71ad07","state":"kept","text":"Semantics–structure disentanglement enabling control of content/style level"}
+{"component_id":"co_499d88dbdb69820d7df78fe2","probe_id":"q_abb868a85395","state":"kept","text":"mannequin-style faces for virtual fitting room avatars as a moderator"}
+{"component_id":"co_4faec8bb90b62c73446944c4","probe_id":"q_abb868a85395","state":"omitted","text":"laboratory experiments"}
+{"component_id":"co_699c9f8aa3cabcf7c93b06bd","probe_id":"q_abb868a85395","state":"omitted","text":"presenting high-status products"}
+{"component_id":"co_880689e120c27963c920f640","probe_id":"q_abb868a85395","state":"omitted","text":"field experiment with transactional data"}
+{"component_id":"co_a8983eb405ca55ee94fb2454","probe_id":"q_abb868a85395","state":"omitted","text":"promoting diversified beauty standards"}
+{"component_id":"co_fa5b3f01d6c1cc747846fb71","probe_id":"q_abb868a85395","state":"omitted","text":"providing opportunities for prosocial behavior"}
+{"component_id":"co_fcda5a83df25baaa606798a7","probe_id":"q_abb868a85395","state":"omitted","text":"self-image threat and blame-shifting account"}
+{"component_id":"co_a24f0509f6138694e0d47eb5","probe_id":"q_afc3c4ef2b0c","state":"kept","text":"open-source library automating the end-to-end all-atom classical MD simulation workflow for diverse polymers"}
+{"component_id":"co_a886cf724a2e5645df1e193b","probe_id":"q_afc3c4ef2b0c","state":"omitted","text":"high-throughput property database of amorphous polymers"}
+{"component_id":"co_c0af589649f39925d7bbadb6","probe_id":"q_afc3c4ef2b0c","state":"omitted","text":"comparison with experimental data to validate calculation conditions"}
+{"component_id":"co_f741071a5174fd04967fb7df","probe_id":"q_afc3c4ef2b0c","state":"omitted","text":"identification of high thermal conductivity polymers and mechanisms"}
+{"component_id":"co_f81fdcc13f2ed2ccc161f491","probe_id":"q_afc3c4ef2b0c","state":"omitted","text":"machine-learning calibration of bias and variance in MD-calculated properties"}
+{"component_id":"co_1a0ff141cadbbbca505de5af","probe_id":"q_b0c9a0185f5a","state":"omitted","text":"min-max value function update incorporating adversarial perturbations"}
+{"component_id":"co_3dbf8c1c5d8478848a123d04","probe_id":"q_b0c9a0185f5a","state":"omitted","text":"dynamic-programming fitted value iteration over a compact state domain"}
+{"component_id":"co_f40e6f45e209c08ad80cd925","probe_id":"q_b0c9a0185f5a","state":"kept","text":"closed-form optimal adversarial perturbations (states, actions, observations, model parameters) derived from continuous-time reinforcement learning, requiring no state/action discretization"}
+{"component_id":"co_22e65a102ab94aaa94f43ed2","probe_id":"q_b143b447e05a","state":"kept","text":"structure tokens that harmonize structure-based aggregation across source domains during pre-training"}
+{"component_id":"co_26b87a03dd1e67ab23ed09e5","probe_id":"q_b143b447e05a","state":"omitted","text":"holistic prompts for cross-domain adaptation"}
+{"component_id":"co_66dcfd8f26d8872e11eec561","probe_id":"q_b143b447e05a","state":"omitted","text":"specific prompts for domain-specific adaptation"}
+{"component_id":"co_45294f8a820deb59029823a2","probe_id":"q_b19ea730fb17","state":"omitted","text":"Second algorithm based on a new physical interpretation of forest edge centrality"}
+{"component_id":"co_aa29d9eb6f657be40b654c6c","probe_id":"q_b19ea730fb17","state":"kept","text":"Estimator for forest matrix entries combining two variance reduction techniques, usable for both node and edge centrality"}
+{"component_id":"co_917194bc7b2432e8a6968644","probe_id":"q_b418fa05acce","state":"omitted","text":"super-twisting sliding mode control law"}
+{"component_id":"co_9784de98619f214c2c83a494","probe_id":"q_b418fa05acce","state":"kept","text":"feedforward dynamic compensation term for model nonlinearities, insensitive to measurement noise"}
+{"component_id":"co_a0b53ceabbedab46973b9768","probe_id":"q_b418fa05acce","state":"omitted","text":"Lyapunov-based stability analysis"}
+{"component_id":"co_2fe1b9aedd6102329515dfc0","probe_id":"q_b4c42b8259b5","state":"omitted","text":"Low-complexity EP variant for sparse signal recovery obtained by constraint reformulation"}
+{"component_id":"co_63d5eb081a1f8dddfeebbfb2","probe_id":"q_b4c42b8259b5","state":"kept","text":"Unified constrained Bethe free energy minimization framework recovering VMP, BP and EP through different constraint choices"}
+{"component_id":"co_7f45e8c3daba02fed2f40995","probe_id":"q_b4c42b8259b5","state":"omitted","text":"Systematic derivation of hybrid message passing for complex inference tasks"}
+{"component_id":"co_f7f2ac786ae8cd13ce33f95d","probe_id":"q_b4c42b8259b5","state":"omitted","text":"Hybrid algorithm for joint sparse signal recovery and statistical model learning"}
+{"component_id":"co_1de30ef7e89be740285d21b3","probe_id":"q_b5cdf3c2ea77","state":"omitted","text":"VLM-based segmentation of the identified object across multiple views"}
+{"component_id":"co_af82610101cebc606a0f65c6","probe_id":"q_b5cdf3c2ea77","state":"omitted","text":"lifting per-view segmentation results to 3D and aggregating them into the point cloud using geometric information"}
+{"component_id":"co_c880d6765d9fc9c11141c1cc","probe_id":"q_b5cdf3c2ea77","state":"kept","text":"language-model chain-of-thought parsing of the task description to identify the object of interest"}
+{"component_id":"co_531b675c3e4f4359c95a9cb9","probe_id":"q_b6c981e68b4d","state":"omitted","text":"gradient encryption method"}
+{"component_id":"co_635bd59c5c9c721ea3cf409e","probe_id":"q_b6c981e68b4d","state":"omitted","text":"federated content representation learning across domains"}
+{"component_id":"co_99c4d70da3c1b5031c31ffbd","probe_id":"q_b6c981e68b4d","state":"kept","text":"universal item feature space built from item description texts"}
+{"component_id":"co_c18091f3473e96e7ec2eca6f","probe_id":"q_b6c981e68b4d","state":"omitted","text":"two prompt fine-tuning strategies for the target domain"}
+{"component_id":"co_d690bc8fdd456bff25464b00","probe_id":"q_b6c981e68b4d","state":"omitted","text":"FL schema using only users' local client interactions"}
+{"component_id":"co_2879dbb99abadd9905e1f799","probe_id":"q_b6d220d81be0","state":"kept","text":"category conditional self-attention"}
+{"component_id":"co_5f251c9b75be5d0572252683","probe_id":"q_b6d220d81be0","state":"omitted","text":"multi-task learning"}
+{"component_id":"co_1418f3c66fee3840c4095649","probe_id":"q_b6dbb7f3e82b","state":"omitted","text":"Inference by sampling noisy spans from a Gaussian and denoising them with the learned reverse process"}
+{"component_id":"co_bea010333c771324c38e9053","probe_id":"q_b6dbb7f3e82b","state":"kept","text":"Boundary-denoising diffusion formulation of NER (fixed forward noising of gold boundaries, learned reverse process)"}
+{"component_id":"co_33b29e62bbd1724840a549e0","probe_id":"q_b70ca59968f8","state":"omitted","text":"benchmark design using random subsets of biobank data with varying sample sizes"}
+{"component_id":"co_3fafb588c2a5b278cdca489a","probe_id":"q_b70ca59968f8","state":"omitted","text":"comparison of non-deep ML models (Elastic Net, XGBoost, SVM) versus deep models (DNN, LSTM)"}
+{"component_id":"co_4cab5359a2993f1e0e436898","probe_id":"q_b70ca59968f8","state":"kept","text":"hit curve as a visual tool for assessing rare-event prediction"}
+{"component_id":"co_129800e86bdae9c8ad09c4d8","probe_id":"q_bc0c5e3f3648","state":"omitted","text":"transmit beamforming optimization with SDR and SCA"}
+{"component_id":"co_3e8d0f16135460ebb9466368","probe_id":"q_bc0c5e3f3648","state":"omitted","text":"RIS-aided ISCPT-NOMA system framework"}
+{"component_id":"co_605343f42edb1d14a1438149","probe_id":"q_bc0c5e3f3648","state":"omitted","text":"closed-form decoding order optimization"}
+{"component_id":"co_6eaa51fce9ba7867c0b3f0c9","probe_id":"q_bc0c5e3f3648","state":"kept","text":"RIS phase shift subproblem solved with ADMM"}
+{"component_id":"co_8e232fbefbe08d9b69eaddca","probe_id":"q_bc0c5e3f3648","state":"omitted","text":"power splitting factor optimization with SCA"}
+{"component_id":"co_df9abeb6e184eae88b10c495","probe_id":"q_bc0c5e3f3648","state":"omitted","text":"block coordinate descent decomposition into four subproblems"}
+{"component_id":"co_27eebba6c766b25d869623ed","probe_id":"q_bdb10f09fb9c","state":"omitted","text":"Time-to-event comparison of viremia testing and treatment initiation between patients with and without TB"}
+{"component_id":"co_60e8e38f1f224fcc613ed7c6","probe_id":"q_bdb10f09fb9c","state":"omitted","text":"Stage-by-stage HCV care cascade loss-to-follow-up estimation and temporal trends in patients with and without TB"}
+{"component_id":"co_6611a8f23f0da3547387b866","probe_id":"q_bdb10f09fb9c","state":"omitted","text":"Linkage of HCV program, TB program, and death registry databases via national ID numbers"}
+{"component_id":"co_66e0facce5ddea0aec9f68d6","probe_id":"q_bdb10f09fb9c","state":"kept","text":"Risk factor analysis of loss to follow-up among TB patients, adjusted for age, sex, and TB case definition"}
+{"component_id":"co_a3e9dc62ba297f00105870f6","probe_id":"q_be3259727baa","state":"omitted","text":"measuring pup size after parturition"}
+{"component_id":"co_d8441ba7ee843d023d2810c5","probe_id":"q_be3259727baa","state":"kept","text":"sampling ten colonies across urbanization levels over three years"}
+{"component_id":"co_dec32b231426394168bb179a","probe_id":"q_be3259727baa","state":"omitted","text":"monitoring bats' reproductive state"}
+{"component_id":"co_40de9a6274e6598644cff3eb","probe_id":"q_be94c1fa8d95","state":"kept","text":"Shared coupons with experience cocreation (giver and receiver jointly create a shared experience before redemption)"}
+{"component_id":"co_836612c8a91d5d753fc6aeba","probe_id":"q_be94c1fa8d95","state":"omitted","text":"Ex post communication strategy (social vs. economic messages)"}
+{"component_id":"co_d62bc003edb6e84ee72bb681","probe_id":"q_be94c1fa8d95","state":"omitted","text":"Coupon face value manipulation (low vs. high)"}
+{"component_id":"co_4cc5f677fb0f2b757ae9f339","probe_id":"q_be9534de1aa1","state":"kept","text":"memory module that learns the evolving data trend without labels"}
+{"component_id":"co_68e35c046aaec6a22e3bd160","probe_id":"q_be9534de1aa1","state":"omitted","text":"proof of optimum memory size for drift handling"}
+{"component_id":"co_6e8e57fd0d992ab982a8cc34","probe_id":"q_be9534de1aa1","state":"omitted","text":"denoising autoencoder for representation learning"}
+{"component_id":"co_83795c711bbee7ff54e83212","probe_id":"q_be9534de1aa1","state":"omitted","text":"two architecture design choices for robustness to memory poisoning"}
+{"component_id":"co_0aef7360e8079247f5e13ab7","probe_id":"q_beffc57a5abd","state":"omitted","text":"conversion of bio-graphite to rGO via modified Hummers method"}
+{"component_id":"co_b5b8cbd90fc3f58f193725a8","probe_id":"q_beffc57a5abd","state":"kept","text":"catalyst-free, activator-free, solvent-free synthesis of bio-graphite from Pterocarpus marsupium leaves"}
+{"component_id":"co_c98a68b9a5c809761f7d3011","probe_id":"q_beffc57a5abd","state":"omitted","text":"ultrasonication-based incorporation of orthorhombic MoO3 into rGO at varied weight percentages"}
+{"component_id":"co_0a1b18af45b6185845b4dd3e","probe_id":"q_c07242fc15f7","state":"kept","text":"online algorithm for dynamic utility maximization with provable competitive ratio"}
+{"component_id":"co_55f65c42c4774eebe15ba3d4","probe_id":"q_c07242fc15f7","state":"omitted","text":"performance-guaranteed approximation algorithm for the static problem at larger sizes"}
+{"component_id":"co_5d69740bfb5819107eada2be","probe_id":"q_c07242fc15f7","state":"omitted","text":"ILP formulation for the static utility maximization problem"}
+{"component_id":"co_3efe25d84765f5bd0cdabf86","probe_id":"q_c22119e67f42","state":"omitted","text":"novel metrics for assessing model reproducibility"}
+{"component_id":"co_4cc7f2a5f929f66c57d21077","probe_id":"q_c22119e67f42","state":"kept","text":"model-agnostic framework reinforcing AutoML with explainable and reproducible AI tools, including clinician interpretation and expert integration during model development"}
+{"component_id":"co_c05d7532e54d2190e266d410","probe_id":"q_c22119e67f42","state":"omitted","text":"analysis of evolving clinical practice effects"}
+{"component_id":"co_c46effe20f048ce11da8af18","probe_id":"q_c22119e67f42","state":"omitted","text":"spinal cord injury hemodynamic application"}
+{"component_id":"co_466920d1902b72b6eed35f71","probe_id":"q_c34a742577b3","state":"kept","text":"reduction of computing the relevant quantities to evaluating ℓ2 norms of vectors"}
+{"component_id":"co_d5e7006b039d42fcaf79d119","probe_id":"q_c34a742577b3","state":"omitted","text":"nearly linear time estimation algorithm based on Laplacian solvers with proved error guarantee for each quantity"}
+{"component_id":"co_9bb5ada124def14e44ab0606","probe_id":"q_c34b5d34bd16","state":"omitted","text":"evaluation of GNN explanations without ground truth"}
+{"component_id":"co_d13ebdd7ed191b769889a564","probe_id":"q_c34b5d34bd16","state":"kept","text":"learning explanations via counterfactual and factual reasoning"}
+{"component_id":"co_336dda1ff3c0ce79ec4fb57a","probe_id":"q_c5879e113f04","state":"kept","text":"reinforcement learning-based, continually updated spatio-temporal area importance estimation"}
+{"component_id":"co_978fa2ac32a76cce20a32b93","probe_id":"q_c5879e113f04","state":"omitted","text":"online matrix completion algorithm with spatio-temporal constraints"}
+{"component_id":"co_98fed2d60a85e819b3f1d3b5","probe_id":"q_c5879e113f04","state":"omitted","text":"worker selection based on the prophet secretary problem"}
+{"component_id":"co_07fcfd92495ff0b9f0e12552","probe_id":"q_c6d755d0975e","state":"kept","text":"impedance-varying data generation method capturing harmonic propagation to supply voltage and interactions among loads"}
+{"component_id":"co_7c013347732e5a9738f043ff","probe_id":"q_c6d755d0975e","state":"omitted","text":"identification and electromagnetic-transient modeling of electronics-based residential end-use loads"}
+{"component_id":"co_a88f49ffed31800b6f1854a1","probe_id":"q_c6d755d0975e","state":"omitted","text":"least-squares identification of frequency coupling matrix-based harmonic load models from the generated dataset"}
+{"component_id":"co_3879498978cc1291a6bf303e","probe_id":"q_c83518659ba3","state":"omitted","text":"Successful sensing probability derivation for traffic characterization"}
+{"component_id":"co_9b6f51225bdac37077633627","probe_id":"q_c83518659ba3","state":"omitted","text":"Transient analysis under antenna misalignment of a sensing UAV"}
+{"component_id":"co_aa75f624e4ba4aba9eb17055","probe_id":"q_c83518659ba3","state":"omitted","text":"Delay minimization problem with power allocation for sensing-communication trade-off"}
+{"component_id":"co_b4d1ccb148e927bb0c2c42b9","probe_id":"q_c83518659ba3","state":"kept","text":"Stochastic network calculus delay violation analysis of the two-stage sensory data transmission queue"}
+{"component_id":"co_d47676a872b758d0e8f118c2","probe_id":"q_c83518659ba3","state":"omitted","text":"Poisson cluster process model of UAV formation"}
+{"component_id":"co_1e175a9db3c11037112af727","probe_id":"q_ca6f3f033ad1","state":"omitted","text":"multi-class classification of ion channel kinetics"}
+{"component_id":"co_6d931c307a0709f8ddd9c66c","probe_id":"q_ca6f3f033ad1","state":"kept","text":"machine learning anomaly detection that excludes recordings incompatible with ion channel behavior"}
+{"component_id":"co_8eabbc3dcdcf52b59efb7617","probe_id":"q_ca6f3f033ad1","state":"omitted","text":"bidirectional long short-term memory"}
+{"component_id":"co_8f572b74b5794a9319a3e032","probe_id":"q_ca6f3f033ad1","state":"omitted","text":"1D convolutional neural network"}
+{"component_id":"co_f79b04c89ba53dd784f0f370","probe_id":"q_ca6f3f033ad1","state":"omitted","text":"attention mechanism"}
+{"component_id":"co_097bbd25db4e52647414f76e","probe_id":"q_cb104c38992a","state":"omitted","text":"3D deployment optimization of the high altitude platform station"}
+{"component_id":"co_2730081399a80823b9443586","probe_id":"q_cb104c38992a","state":"kept","text":"Flexible fusion of slotted ALOHA and non-orthogonal multiple access for uplink access"}
+{"component_id":"co_85a469ed0fd593d47afb44b4","probe_id":"q_cb104c38992a","state":"omitted","text":"Advantage Actor-Critic based resource scheduling"}
+{"component_id":"co_fb6939cacc40a3f972ddc4a6","probe_id":"q_cb104c38992a","state":"omitted","text":"Markov decision process formulation of power allocation for spectral efficiency under device power constraints"}
+{"component_id":"co_94a5d818e1ac64865b75f75d","probe_id":"q_cbeb6fdf1713","state":"omitted","text":"new dataset of social web instances mined from Reddit and YouTube"}
+{"component_id":"co_d959d5b14e4e0c808505c4d9","probe_id":"q_cbeb6fdf1713","state":"kept","text":"automatic detection of posts voicing anticipatory infrastructure failure concerns, with forwarding to authorities"}
+{"component_id":"co_3f7c17a81376ed24687d8b27","probe_id":"q_cbfa2943f6ed","state":"kept","text":"Four-class evaluation framework (promise, technical task-specific efficacy, clinical decision making, postdeployment efficacy) with a claim produced per class"}
+{"component_id":"co_48c537a43eae9503e85a24ee","probe_id":"q_cbfa2943f6ed","state":"omitted","text":"Best practices for evaluating AI algorithms within each class"}
+{"component_id":"co_8ab4178dc85762cf164f4b8d","probe_id":"q_cbfa2943f6ed","state":"omitted","text":"Tabulated guideline set summarizing key best practices"}
+{"component_id":"co_14996da17bbfb3c3e140730b","probe_id":"q_cc271a128386","state":"omitted","text":"Probability-based Mask Quality measure (modified Probabilistic Detection Quality using binary masks)"}
+{"component_id":"co_8c8465304bbb46af725626f8","probe_id":"q_cc271a128386","state":"kept","text":"Bayesian adaptation of Mask-RCNN with Monte Carlo dropout, including spatial aleatoric/epistemic variance estimation"}
+{"component_id":"co_0c88d9b1daff7caec6073842","probe_id":"q_cc991f94a0c6","state":"kept","text":"encoder-decoder generator with VQ-VAE discrete latent representations used to select relevant evidence and expose rationales"}
+{"component_id":"co_fca9da454f752ec1a73c4fd0","probe_id":"q_cc991f94a0c6","state":"omitted","text":"automatic retrieval of evidence for an event from a large text corpus"}
+{"component_id":"co_4adc74816a8434368a332984","probe_id":"q_cd14388c6329","state":"omitted","text":"formal proof of existence of dominating inputs in typical systems"}
+{"component_id":"co_899f854c0e3428ff4b703c17","probe_id":"q_cd14388c6329","state":"kept","text":"gradient-based synthesis of adversarial dominating inputs in multiple formats"}
+{"component_id":"co_9810297ea27ed8e8e3beab25","probe_id":"q_cd14388c6329","state":"omitted","text":"greybox fuzz testing guided by saliency score of victim participants"}
+{"component_id":"co_2f8df760d70fc16a3ae14d63","probe_id":"q_cf86b0ff2f51","state":"omitted","text":"layer-to-layer epitaxial growth activation yielding single crystalline-like texture and suppressed segregation"}
+{"component_id":"co_716c02e5353f0fe5c3e31e28","probe_id":"q_cf86b0ff2f51","state":"kept","text":"non-equiatomic Ti-Zr-Hf-Nb-Ta-Mo composition designed as a super-solid solutionized biomedical high entropy alloy"}
+{"component_id":"co_fd8532cdf1dbf734c473abbf","probe_id":"q_cf86b0ff2f51","state":"omitted","text":"laser powder bed fusion fabrication"}
+{"component_id":"co_1f47d29835c7c79adb89098b","probe_id":"q_d0a869ca2258","state":"kept","text":"Channel differences in source credibility and content control that reduce engagement with organic content"}
+{"component_id":"co_67bdb018da27bcd9f311fa69","probe_id":"q_d0a869ca2258","state":"omitted","text":"Ad intrusiveness as mediator (ruling out ad recognition as alternative)"}
+{"component_id":"co_77aa11a6c7075ae5cab826c9","probe_id":"q_d0a869ca2258","state":"omitted","text":"Comparison of in-feed ad click-through and conversion rates between subscription and recommendation channels"}
+{"component_id":"co_91f80a44b3fd6d7fe4b7f6c2","probe_id":"q_d0a869ca2258","state":"omitted","text":"Moderation by ad attributes (informational vs. emotional appeal; direct vs. indirect link)"}
+{"component_id":"co_eb80d9306e4de917ed04438b","probe_id":"q_d0a869ca2258","state":"omitted","text":"Eye-tracking measurement of engagement, intrusiveness and ad interest"}
+{"component_id":"co_4aaf6baf7f34187ecac6861e","probe_id":"q_d243027020d0","state":"omitted","text":"attack robustness enhancement method"}
+{"component_id":"co_5b96acb78371f92f3185a9ac","probe_id":"q_d243027020d0","state":"omitted","text":"acoustic-signal-triggered patch with injected camera distortion for hiding, creating or altering attacks"}
+{"component_id":"co_c2127e2704ba2d2a54fd6e36","probe_id":"q_d243027020d0","state":"kept","text":"content-based camouflage method"}
+{"component_id":"co_d6d7c6a521890dee36bfab9a","probe_id":"q_d63213078d04","state":"kept","text":"autonomous open-source trap that images adhesive cards at 20-minute intervals"}
+{"component_id":"co_f73187cd67241ccbcac08290","probe_id":"q_d63213078d04","state":"omitted","text":"custom deep learning algorithms for scoring where, when and which insects were captured"}
+{"component_id":"co_b5a28ec1d636c8c9ed8df70d","probe_id":"q_d63bad14df5e","state":"kept","text":"Decentralized receiver with no CPU, all detection done in distributed nodes"}
+{"component_id":"co_b7e2a15555bd5fd260cb5c30","probe_id":"q_d63bad14df5e","state":"omitted","text":"Uncoordinated detection scheme designed via a combined message-passing framework"}
+{"component_id":"co_3ca13288274e2f57dbe0031c","probe_id":"q_d678b311f234","state":"omitted","text":"GW quasi-particle correction assessment"}
+{"component_id":"co_98056a9c4dabb66cc729fba1","probe_id":"q_d678b311f234","state":"omitted","text":"analysis of electronic properties and band symmetries"}
+{"component_id":"co_c0e28209bca799d84d267d26","probe_id":"q_d678b311f234","state":"omitted","text":"comparison of similarity and tuning limits across the compound family"}
+{"component_id":"co_c2d91f35695405704a964ef9","probe_id":"q_d678b311f234","state":"kept","text":"chemical stability analysis against multiple decomposition reaction pathways, identifying stable formation regions"}
+{"component_id":"co_eaca31b8db72329e18b0c671","probe_id":"q_d678b311f234","state":"omitted","text":"phonon calculations for mechanical stability"}
+{"component_id":"co_9a441098b208bccc48ad1fa7","probe_id":"q_d7cbb01e7e06","state":"kept","text":"Pixel-level pseudo-supervision combining the tag-based localization map with a saliency map from a pretrained saliency detector"}
+{"component_id":"co_cc9055d1d49e360f0ee878d0","probe_id":"q_d7cbb01e7e06","state":"omitted","text":"Joint training strategy exploiting the complementary relationship between localization and saliency information"}
+{"component_id":"co_272550eb562fc2ffdbb23974","probe_id":"q_da23faaed6df","state":"omitted","text":"contrastive loss making embeddings indistinguishable across protected groups"}
+{"component_id":"co_7b97e4786e77738e8726d261","probe_id":"q_da23faaed6df","state":"kept","text":"self-knowledge distillation to preserve representation quality for downstream tasks"}
+{"component_id":"co_a4539edd6e21ede6ad151df5","probe_id":"q_da23faaed6df","state":"omitted","text":"counterfactual pair similarity objective"}
+{"component_id":"co_ad4ec29ce3ff12cb92bc93a3","probe_id":"q_da23faaed6df","state":"omitted","text":"joint optimization of group fairness and counterfactual fairness"}
+{"component_id":"co_1eb697e2ae80d3eb0f9a063d","probe_id":"q_dace8f4cbcdd","state":"kept","text":"x-ray diffraction measurement of peak breadth and peak intensity, linked to grain size, lattice strain and texture, for white layer detection"}
+{"component_id":"co_c3063c6ffe5294f0601ee74f","probe_id":"q_dace8f4cbcdd","state":"omitted","text":"spatially resolved acoustic spectroscopy using laser-generated surface acoustic waves to identify anomalous surfaces through texture sensitivity"}
+{"component_id":"co_2efcf64cb46a0ab650013b50","probe_id":"q_dbacca531d51","state":"kept","text":"self-supervised masked-language-modeling-style pretraining task producing contextual byte embeddings"}
+{"component_id":"co_571d74c133acffb17971b395","probe_id":"q_dbacca531d51","state":"omitted","text":"finetuning pretrained byte embeddings for downstream disassembly tasks (function boundary and instruction recovery)"}
+{"component_id":"co_7e7beb27fd613474595d83f4","probe_id":"q_de5cc8aac708","state":"kept","text":"interaction between peer-consumer preference similarity and good-preference fit in explaining social contagion"}
+{"component_id":"co_e7b0fb2a9e17f3a9f92a5396","probe_id":"q_de5cc8aac708","state":"omitted","text":"collection of music-platform data (play histories, friendships, social tags, new song profiles)"}
+{"component_id":"co_03ec4851eb37f7198b9e8ea8","probe_id":"q_df5be1e39455","state":"omitted","text":"Autoencoder deep neural network that reconstructs features before Cox regression (combined deep survival system)"}
+{"component_id":"co_1a2e4765dab5dc40e6b9c086","probe_id":"q_df5be1e39455","state":"kept","text":"Cox regression-based survival prediction system using symptom features, producing survival probability and ranking influential symptoms"}
+{"component_id":"co_49cd65ee03eebe723a96ff07","probe_id":"q_df6133482806","state":"omitted","text":"spectral hypergraph convolutional operators"}
+{"component_id":"co_70c8122b093656ad1c269636","probe_id":"q_df6133482806","state":"omitted","text":"intra- and inter-message passing strategies for information exchange within and across domains"}
+{"component_id":"co_a15613e33d0f104d6cd2003d","probe_id":"q_df6133482806","state":"kept","text":"scalable transformation of the multiplex bipartite network into two sets of homogeneous hypergraphs"}
+{"component_id":"co_69e44d90d97096069254b3cf","probe_id":"q_df9f3231529b","state":"kept","text":"student-centered graph with neighbor-aggregated inductive mastery inference"}
+{"component_id":"co_8b44066442010684f0334163","probe_id":"q_df9f3231529b","state":"omitted","text":"construction-aggregation-generation-transformation process for learning final representations of students, exercises and concepts"}
+{"component_id":"co_9aca1bf1310b41755ebdef49","probe_id":"q_e06c1c373d04","state":"omitted","text":"combination with planning under unreliable dynamics for data-efficient online adaptation"}
+{"component_id":"co_e047073674ece7645094094a","probe_id":"q_e06c1c373d04","state":"kept","text":"adaptation method focused on regions of similar source and target dynamics"}
+{"component_id":"co_84a2ce848c0bc2c746f1915c","probe_id":"q_e06d4993a675","state":"omitted","text":"preparation of new complex concentrated alloys based on the model"}
+{"component_id":"co_930784099074b7549d16f361","probe_id":"q_e06d4993a675","state":"kept","text":"multi-objective machine learning model for simultaneous prediction of modulus and yield strength"}
+{"component_id":"co_f934e85eb13a0da77f1e0e40","probe_id":"q_e06d4993a675","state":"omitted","text":"systematic analysis and identification of critical features influencing modulus and strength"}
+{"component_id":"co_2ffc3eb8593f2d20e6b58cef","probe_id":"q_e0adf040da55","state":"omitted","text":"pressure-based nudges (quantity scarcity, time scarcity, social persuasion)"}
+{"component_id":"co_50976d20cef28c4952306b57","probe_id":"q_e0adf040da55","state":"kept","text":"self-assurance nudges (choice confirmation, style/size checking, purchase justification)"}
+{"component_id":"co_1453bb1da2978e831be9182b","probe_id":"q_e1c2df43980c","state":"omitted","text":"type-associated encoder"}
+{"component_id":"co_4e445b02ec8105bcbda4278e","probe_id":"q_e1c2df43980c","state":"omitted","text":"tree representation of code with node type information"}
+{"component_id":"co_8b1c682fb9bf7fe075812cde","probe_id":"q_e1c2df43980c","state":"omitted","text":"type-restricted decoder"}
+{"component_id":"co_c317206d66ed4168504f8ee5","probe_id":"q_e1c2df43980c","state":"kept","text":"hierarchical reinforcement learning training method"}
+{"component_id":"co_0d44e6b54b35ff9358f4d876","probe_id":"q_e3794c83f1a2","state":"omitted","text":"Deep learning model detecting and classifying glomerular lesions according to the Berden classification"}
+{"component_id":"co_7e0a7a0c2ffc6f49601a54e3","probe_id":"q_e3794c83f1a2","state":"kept","text":"Grad-CAM heatmap explainability analysis reviewed by pathologists, including comparison with human criteria and effect of training settings"}
+{"component_id":"co_2d62c7845fff151c4a3e8699","probe_id":"q_e42467fc0166","state":"omitted","text":"kinase-independent function of SEL-5 and independence from DPY-23/AP2M1 phosphorylation"}
+{"component_id":"co_46d462f21d216197761196d0","probe_id":"q_e42467fc0166","state":"omitted","text":"SEL-5 with retromer as positive regulator of EGL-20/Wnt signalling in QL neuroblast daughter migration"}
+{"component_id":"co_504eb778d5af859ea772a834","probe_id":"q_e42467fc0166","state":"omitted","text":"CWN-1 and CWN-2 with CFZ-2 as positive regulators of excretory cell outgrowth"}
+{"component_id":"co_b8a35b1f676eaea95a7f326f","probe_id":"q_e42467fc0166","state":"kept","text":"LIN-44/Wnt with LIN-17/Frizzled generating an inhibitory termination signal for excretory cell outgrowth"}
+{"component_id":"co_c41812e0f7cd1f44e8dce5a6","probe_id":"q_e42467fc0166","state":"omitted","text":"SEL-5 with retromer in excretory canal cell outgrowth"}
+{"component_id":"co_3c3063af7e1e036cbadc9f6b","probe_id":"q_e6720dba1f44","state":"kept","text":"dynamic power allocation jointly constrained by peak side-lobe level and ToA accuracy while maximizing communication capacity"}
+{"component_id":"co_56663908a705bc1cd6bba76d","probe_id":"q_e6720dba1f44","state":"omitted","text":"communication-priority behavior when sensing performance is insufficient"}
+{"component_id":"co_3d7b6019f0d4585541c9a6e4","probe_id":"q_e6e91eed47d0","state":"omitted","text":"ray-tracing-generated indoor datasets"}
+{"component_id":"co_4a0a811d6b18dbbab7af45a4","probe_id":"q_e6e91eed47d0","state":"omitted","text":"three network structures with different numbers of trainable parameters"}
+{"component_id":"co_adde59fb3b390fc4b2ce45c3","probe_id":"q_e6e91eed47d0","state":"kept","text":"deep learning location- and orientation-based 3D beam selection method"}
+{"component_id":"co_cd2cd6a0c78fe449a3314527","probe_id":"q_e713a0bf845a","state":"kept","text":"simplified intensity-based augmentation with random number of transformations and uniformly sampled continuous distortion strengths"}
+{"component_id":"co_d3a75ebe62ee77830214702b","probe_id":"q_e713a0bf845a","state":"omitted","text":"confidence-based adaptive injection of labelled information into unlabeled samples"}
+{"component_id":"co_70171d5329bc1cf8a84e9bc4","probe_id":"q_e787cce13e46","state":"kept","text":"suite of public atomistic models jointly optimized for energy, force, and stress"}
+{"component_id":"co_c9e5882395fe8718b09219a2","probe_id":"q_e787cce13e46","state":"omitted","text":"pressure-resolved dataset built by randomized high-pressure sampling"}
+{"component_id":"co_f35aa3e8e01c58491ad56bfb","probe_id":"q_e787cce13e46","state":"omitted","text":"uncertainty-guided concurrent learning for iterative dataset refinement"}
+{"component_id":"co_9786cee4cca24987606b3d0f","probe_id":"q_e7ccf32a344e","state":"kept","text":"SfM-derived depth from mono camera image stream"}
+{"component_id":"co_a4e583de2ecf8912851df28c","probe_id":"q_e7ccf32a344e","state":"omitted","text":"Alternative colour space representations (light/saturation, CIELAB) combined with depth"}
+{"component_id":"co_e3250ec5af63bc7b0cd09aa2","probe_id":"q_e7ccf32a344e","state":"omitted","text":"Depth layer combined with colour input to Mask R-CNN"}
+{"component_id":"co_e4d5f7db4ad38abe87676d71","probe_id":"q_e7ccf32a344e","state":"omitted","text":"Five outdoor cabbage data sets recorded under varying lighting"}
+{"component_id":"co_0034aef1935efb5a985f3683","probe_id":"q_e9b7982697b9","state":"omitted","text":"variational message passing receiver options with range of complexity-performance trade-offs"}
+{"component_id":"co_87da7a20f3ca48cc37fb3d6c","probe_id":"q_e9b7982697b9","state":"kept","text":"distribution of processing into local processing units working in parallel and sharing outcomes with a central processing unit"}
+{"component_id":"co_f89d2a763359029dab09064f","probe_id":"q_e9b7982697b9","state":"omitted","text":"designs tailored to exploit spatial non-stationarities"}
+{"component_id":"co_4f713b8005eb77d7ec965895","probe_id":"q_eb73cddca1b5","state":"omitted","text":"neural baseline model extending sentence-level IE models to document-level"}
+{"component_id":"co_9c62c9e47fb9c1b3be28f5e1","probe_id":"q_eb73cddca1b5","state":"kept","text":"hybrid annotation procedure combining automatic and human annotations using existing scientific knowledge resources"}
+{"component_id":"co_c998dd53b85a8851b649ded5","probe_id":"q_eb73cddca1b5","state":"omitted","text":"document-level IE dataset covering salient entity identification and N-ary relation identification"}
+{"component_id":"co_6a5f6926f7b7639cdfca520a","probe_id":"q_ec816ad39ab4","state":"kept","text":"per-instance signed distance field surface representation with instance-aware volumetric silhouette rendering into instance masks"}
+{"component_id":"co_933a38d6221eba9751e4d0ad","probe_id":"q_ec816ad39ab4","state":"omitted","text":"decomposition of instance SDF into cuboid SDF and residual distance field for end-to-end 3D box optimization"}
+{"component_id":"co_98da14166cd25856691c3226","probe_id":"q_ec816ad39ab4","state":"omitted","text":"training monocular 3D detectors on pseudo labels from the auto-labeling stage"}
+{"component_id":"co_079ab8c0fd70de5fcce7361e","probe_id":"q_ed51d7da1a61","state":"kept","text":"language-model-based enhancement of the ego vehicle's contextual understanding"}
+{"component_id":"co_254c1d647fc95571ac49268d","probe_id":"q_ed51d7da1a61","state":"omitted","text":"language-model-based strengthening of the source memory foundation"}
+{"component_id":"co_1a21bc23fe7e45e3e64c6aa7","probe_id":"q_ed839de875c8","state":"omitted","text":"hard stage training of diffusion models with DP-SGD on sensitive images"}
+{"component_id":"co_be0467338174461fad651949","probe_id":"q_ed839de875c8","state":"omitted","text":"two-stage easy-to-hard curriculum framework"}
+{"component_id":"co_dbf368556c569f0b52138e5d","probe_id":"q_ed839de875c8","state":"kept","text":"central images built by aggregating random sensitive samples, used for early-phase diffusion model training"}
+{"component_id":"co_abda3b90822213d265bad7ce","probe_id":"q_ed9daccd5c55","state":"omitted","text":"Gambogic acid loading as heat shock protein 90 inhibitor and chemotherapeutic for mild-temperature photothermal therapy"}
+{"component_id":"co_c27055cf4c8d520e7a842bba","probe_id":"q_ed9daccd5c55","state":"omitted","text":"Hyaluronic acid conjugation for CD44-targeted delivery to cancer cells"}
+{"component_id":"co_fa7946c2fd84f1c7fa2d53ab","probe_id":"q_ed9daccd5c55","state":"kept","text":"One-pot exfoliation and in situ functionalization of single-layer MoS2 nanosheets using albumin-templated gadolinium oxide nanoparticles as exfoliating agent and MRI T1 contrast agent"}
+{"component_id":"co_08da8bde59f56ed4f2828a2c","probe_id":"q_f029002356e2","state":"omitted","text":"privacy amplification via subsampling with optimal sampling rates"}
+{"component_id":"co_5a530f90bc9929f979c4e4d0","probe_id":"q_f029002356e2","state":"kept","text":"recycler that probabilistically regenerates or releases candidate noisy answers"}
+{"component_id":"co_7e69038c1ba36cb3a09e4f70","probe_id":"q_f029002356e2","state":"omitted","text":"DP kernel generating a noisy answer per iteration"}
+{"component_id":"co_bb71a635795d63502868ef85","probe_id":"q_f029002356e2","state":"omitted","text":"algorithms for tight accounting under composition"}
+{"component_id":"co_e953d3d4de331b84f1a1941c","probe_id":"q_f029002356e2","state":"omitted","text":"budgeting principle sub-allocating budget between kernel and recycler"}
+{"component_id":"co_47f793cd473c649b38082755","probe_id":"q_f02f1fc3e1da","state":"omitted","text":"diffusion model-based category-level 6D pose estimator"}
+{"component_id":"co_8f28b06bb2ef5857656e9ee6","probe_id":"q_f02f1fc3e1da","state":"kept","text":"symmetry-aware pose representation"}
+{"component_id":"co_bd30f52f267f647d655c7d54","probe_id":"q_f02f1fc3e1da","state":"omitted","text":"end-effector segmentation from raw RGB-D data"}
+{"component_id":"co_e9e02d54f0f3db706032a592","probe_id":"q_f02f1fc3e1da","state":"omitted","text":"TOOLEE dataset with end-effector affordance segmentation and usage-based 6D pose definition"}
+{"component_id":"co_1ac98269701be9b6f5843965","probe_id":"q_f10ad21b90a1","state":"kept","text":"Hybrid inversion scheme: learned model gives initial estimate, then optimization refines it"}
+{"component_id":"co_be07861861166126c68b18e2","probe_id":"q_f10ad21b90a1","state":"omitted","text":"Unconditional SDF-parameterized 3D-aware generator (NeRF+GAN) trained without multi-view data"}
+{"component_id":"co_2365d87c336665a3396a2969","probe_id":"q_f16e70524005","state":"omitted","text":"Customer orientation as partial mediator"}
+{"component_id":"co_2857b259eaa7bfbd85446338","probe_id":"q_f16e70524005","state":"omitted","text":"Corporate governance moderators (family ownership, board female representation, board marketing experience)"}
+{"component_id":"co_42041441dd061f56c493f699","probe_id":"q_f16e70524005","state":"omitted","text":"Environmental moderators (dynamism, discretion)"}
+{"component_id":"co_744d63867a06f219974cae5c","probe_id":"q_f16e70524005","state":"omitted","text":"Link between female influence in the top management team and long-term financial performance (Tobin's q)"}
+{"component_id":"co_bdf176eb09162f2ff3aa70ff","probe_id":"q_f16e70524005","state":"kept","text":"Link between rising female influence in the top management team and customer orientation"}
+{"component_id":"co_16bee8a1f372cf0fc8604805","probe_id":"q_f21d32f554b8","state":"omitted","text":"comparison of house price growth with neighboring areas"}
+{"component_id":"co_bc6fd39e434390e0755a42c1","probe_id":"q_f21d32f554b8","state":"omitted","text":"cross-retailer comparison of purchases"}
+{"component_id":"co_f4260e0ee32fecd64fafd357","probe_id":"q_f21d32f554b8","state":"omitted","text":"comparison of political donations to election candidates"}
+{"component_id":"co_f5fe5d299a6a75296a209fd3","probe_id":"q_f21d32f554b8","state":"kept","text":"area-level (postal-code) failure-predicting adoption signal"}
+{"component_id":"co_fe975018665d946bf82f8989","probe_id":"q_f21d32f554b8","state":"omitted","text":"analysis of households that move between areas"}
+{"component_id":"co_610f87e9292986e6f2704a18","probe_id":"q_f233acb4ba46","state":"omitted","text":"cross-bit attention block for fusing mixed-bit spikings"}
+{"component_id":"co_7d4e286b954ec13cce5329ae","probe_id":"q_f233acb4ba46","state":"omitted","text":"cross-time attention block for temporal fusion"}
+{"component_id":"co_a1631843ea1c7ed825bb9520","probe_id":"q_f233acb4ba46","state":"omitted","text":"reconstruction network for HDR and HFR video"}
+{"component_id":"co_f83671377bcaadfb91e0b8ff","probe_id":"q_f233acb4ba46","state":"kept","text":"rolling-mixed-bit spiking readout mechanism"}
+{"component_id":"co_3f1ab4b88969fee9ebd0be9d","probe_id":"q_f3dce62ce255","state":"omitted","text":"Meiotic expression of Rad27 as a related nuclease to rescue exo1 null"}
+{"component_id":"co_7d7658c99531b5df97b3e86c","probe_id":"q_f3dce62ce255","state":"omitted","text":"Meiotic overexpression of Cdc9 ligase to test nick protection"}
+{"component_id":"co_b33ed4daa3d112149dbb61ec","probe_id":"q_f3dce62ce255","state":"kept","text":"Exo1 DNA-binding/DNA-bending structural element mutants used to test the nick-recognition requirement for crossing over"}
+{"component_id":"co_eeb393ddd96ab448ddb61c83","probe_id":"q_f3dce62ce255","state":"omitted","text":"Identification of Exo1 role in crossover interference"}
+{"component_id":"co_2eaf2e80b1c3af0c89e24521","probe_id":"q_f409225f9bb9","state":"kept","text":"Making alternative sources of meaning salient as a remedy, via emphasizing that time saved can be spent on meaningful activities"}
+{"component_id":"co_9ace5c2ff4a45dab2814713f","probe_id":"q_f409225f9bb9","state":"omitted","text":"Meaning of manual labor as a consumer-level construct acting as a barrier to adoption"}
+{"component_id":"co_0220e7958b24937a039923b3","probe_id":"q_f59a4dbad35c","state":"omitted","text":"behavioural and pupillometry experiment manipulating volatility and noise levels in human participants"}
+{"component_id":"co_d2a3f59e3cc6d0456d4c6044","probe_id":"q_f59a4dbad35c","state":"kept","text":"Bayesian observer model with imprecise noise estimates that causes noise to be misattributed as volatility"}
+{"component_id":"co_401be33da92e408c2ea66966","probe_id":"q_f7cd560ffafc","state":"omitted","text":"new training objective yielding robust model with desirable score distribution"}
+{"component_id":"co_4535131dffc5bfc5c9f21ee3","probe_id":"q_f7cd560ffafc","state":"omitted","text":"handling samples with different relevance confidence"}
+{"component_id":"co_eddb0c1f03d57b30598feb52","probe_id":"q_f7cd560ffafc","state":"kept","text":"fine-grained sample construction from click-through data"}
+{"component_id":"co_8eefc83ef93fc35dc408190b","probe_id":"q_f9144f089146","state":"omitted","text":"analytical biaxial failure loci study in principal stress space"}
+{"component_id":"co_a38048be0cb4ce70392054fd","probe_id":"q_f9144f089146","state":"kept","text":"snap-fit assembly of octet-truss lattice from single-thickness Ti-6Al-4V sheet, aligned to stiffest direction, without truss-plane-orthogonality requirement"}
+{"component_id":"co_d799091b0ef7dfc096f7235d","probe_id":"q_f9144f089146","state":"omitted","text":"vacuum brazing to bond nodes"}
+{"component_id":"co_0b7989d31845255c5bae5d41","probe_id":"q_f91bfd86e532","state":"omitted","text":"contrastive multilingual multimodal evaluation set of ambiguous sentences with disambiguating images"}
+{"component_id":"co_1916da331e983ab8033dcc82","probe_id":"q_f91bfd86e532","state":"kept","text":"joint training on visually-conditioned masking and multimodal translation"}
+{"component_id":"co_b49be69b586d1daf13039360","probe_id":"q_f91bfd86e532","state":"omitted","text":"neural adapters on the text-only MT model"}
+{"component_id":"co_fc603c5ca18c64cc175b0a60","probe_id":"q_f91bfd86e532","state":"omitted","text":"guided self-attention mechanism"}
+{"component_id":"co_90aab1a36f4be64e064956e4","probe_id":"q_f94f6ae80a78","state":"omitted","text":"Technique for amortizing symbolic-value checks over a few instructions"}
+{"component_id":"co_94a86def37d0f26ab71b4fc4","probe_id":"q_f94f6ae80a78","state":"kept","text":"TSX-based transactional native execution that rolls back when symbolic use is detected"}
+{"component_id":"co_c44833473b23458424161478","probe_id":"q_f94f6ae80a78","state":"omitted","text":"Hybrid execution switching between native execution and interpretation on symbolic values or modeled functions"}
+{"component_id":"co_26bc18218c85cb6dda306744","probe_id":"q_fad316e90109","state":"omitted","text":"progressive generative coding mechanism"}
+{"component_id":"co_2d54d9fbdca1b8fc7642447f","probe_id":"q_fad316e90109","state":"omitted","text":"residual enhancement mechanism"}
+{"component_id":"co_f6d938396a875a25fef21641","probe_id":"q_fad316e90109","state":"kept","text":"mask-based mechanism for structuring the latent representation and parameterized control of rate and context adaptation"}
+{"component_id":"co_3107a2bf6e5a886fa99788dd","probe_id":"q_fb04fb47135d","state":"omitted","text":"second branch rewriting the prompt with a pre-trained LLM following a defined instruction set"}
+{"component_id":"co_5a316a97581e0ff1d9d5df12","probe_id":"q_fb04fb47135d","state":"kept","text":"retrieval of diverse modifiers from a learned relational graph, followed by fine-tuned LLM rewriting into training-prompt style"}
+{"component_id":"co_65cdf0dd4b7101c002ec2da0","probe_id":"q_fb04fb47135d","state":"omitted","text":"selection of the superior prompt between the two branches"}
+{"component_id":"co_161931ad349cc6605c29079d","probe_id":"q_fb2fa1c017f5","state":"kept","text":"constrained deep reinforcement learning for RIS phase-shift selection in the downlink under latency constraints"}
+{"component_id":"co_3e8c911d680e45c0959af035","probe_id":"q_fb2fa1c017f5","state":"omitted","text":"uplink online LSTM and CNN predicting locations and LoS/NLoS status"}
+{"component_id":"co_43681e7bfbb7e887b7fbbaef","probe_id":"q_fb2fa1c017f5","state":"omitted","text":"centralized online GRU viewpoint prediction"}
+{"component_id":"co_8a3005e031eb568ce071f157","probe_id":"q_fb2fa1c017f5","state":"omitted","text":"distributed federated averaging viewpoint prediction"}
+{"component_id":"co_baca87a47f6bce33ce14d66b","probe_id":"q_fb2fa1c017f5","state":"omitted","text":"MEC-enabled RIS-assisted THz VR network architecture with MEC rendering"}
+{"component_id":"co_28dc4c64c4db60f2d267475b","probe_id":"q_fb3e00b986c8","state":"kept","text":"landmark-based positional representation with high-degree-centrality landmark selection"}
+{"component_id":"co_9ebf75bf917c8ae9618f732c","probe_id":"q_fb3e00b986c8","state":"omitted","text":"graph clustering combined with per-cluster landmark selection"}
+{"component_id":"co_c82b493804fe9719f81ad936","probe_id":"q_fb3e00b986c8","state":"omitted","text":"hierarchical use of positional information (node-to-landmark distances, inter-landmark distances, hierarchical cluster grouping)"}
+{"component_id":"co_408e1f3c908b610e3f7745af","probe_id":"q_fd53baa44da3","state":"omitted","text":"new bounding-box annotated benchmark for video-based sound source localization"}
+{"component_id":"co_d539f6087369b078eef40180","probe_id":"q_fd53baa44da3","state":"kept","text":"automatic hard sample mining added to contrastive learning formulation"}
+{"component_id":"co_e30ebb0916b9015e06baefc2","probe_id":"q_fe1bd34c8b33","state":"kept","text":"agentic vs communal orientation mediating gender differences in payment motives and payment behavior"}
+{"component_id":"co_fa7a90fa06788efe682dedf0","probe_id":"q_fe1bd34c8b33","state":"omitted","text":"marketing communications that raise the salience of social payment motives"}
+{"component_id":"co_ff114b8355279786d92ea3c1","probe_id":"q_fe1bd34c8b33","state":"omitted","text":"hypothetical and real payment studies (evaluation)"}
+{"component_id":"co_27ab246fdcd58a575332fd7e","probe_id":"q_fed54a2dfb7d","state":"kept","text":"arrangement-signal modeling of item placement in the mixed list"}
+{"component_id":"co_d52e495a98b995b0db7ab281","probe_id":"q_fed54a2dfb7d","state":"omitted","text":"constraining the percentage of ads exposed within a range while keeping personalized allocation"}
