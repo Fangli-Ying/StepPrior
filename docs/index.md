@@ -1,6 +1,8 @@
+---
 layout: default
 title: StepPrior
 description: Which Part Was Done Before? A dataset for evidence-based novelty assessment
+---
 
 ![License: CC BY 4.0](https://img.shields.io/badge/Annotations-CC%20BY%204.0-lightgrey.svg)
 ![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)
